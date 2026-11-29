@@ -1,17 +1,23 @@
 {
-  "date": "November 28, 2026",
-  "dayOfWeek": "Saturday",
-  "usNews": [],
+  "date": "November 29, 2026",
+  "dayOfWeek": "Sunday",
+  "usNews": [
+    {
+      "title": "Predictions 2027 and beyond: Amazon’s Werner Vogels on the human advantage in AI",
+      "description": "The next phase of artificial intelligence will be judged by how much useful capability it puts in the hands of people, and whether organizations can afford, secure and control that capability over time. Model intelligence is one part of that equation. The arc…",
+      "url": "https://siliconangle.com/2026/11/28/predictions-2027-and-beyond-amazons-werner-vogels-on-the-human-advantage-in-ai/"
+    }
+  ],
   "miamiNews": [
     {
-      "title": "Gift Ideas for the Music Fan in Your Life",
-      "description": "Tis the season once again to rummage through the barrage of enticing gift ideas for the holidays. Especially if you’re a music fan. Now that physical media is back in vogue, there are a ton of choices available in terms of new albums, old albums, reissued alb…",
-      "url": "https://www.spinmagazine.com/2026/11/gift-ideas-for-the-music-fan-in-your-life/"
+      "title": "Miami & South Florida Business News",
+      "description": "Stay connected with the latest business, technology, and lifestyle news from Miami.",
+      "url": "https://www.miamigov.com"
     }
   ],
   "tip": {
-    "title": "Batch Your Email Reviews",
-    "content": "Check emails at 9 AM, 12 PM, 3 PM instead of constantly. Reduces context-switching and lets you focus on deep work."
+    "title": "Team Connection Hack",
+    "content": "Start your next meeting by asking your team one non-work question: 'What's something you learned this week?' Builds psychological safety and shows you care beyond metrics."
   },
   "actions": [
     {
@@ -31,25 +37,25 @@
     }
   ],
   "article": {
-    "title": "The Founder's Guide to Hiring Your First Team",
-    "source": "Paul Graham Essays",
-    "reason": "As you scale PMC outreach, you'll need help. Start thinking about hiring early.",
-    "url": "http://paulgraham.com"
+    "title": "How to Build a $1M Consulting Business",
+    "source": "First Round Review",
+    "reason": "Directly relevant to scaling your consulting practice. Real numbers on positioning and pricing.",
+    "url": "https://firstround.com"
   },
   "weather": {
-    "temp_range": "64-72",
+    "temp_range": "67-78",
     "condition": "Overcast ",
-    "wind": "5 mph",
-    "humidity": "59%",
-    "chance_rain": "18%"
+    "wind": "8 mph",
+    "humidity": "71%",
+    "chance_rain": "24%"
   },
   "celebration": null,
   "upcoming": [
     {
       "date": "2026-12-25",
       "event": "Christmas",
-      "daysUntil": 27
+      "daysUntil": 26
     }
   ],
-  "generatedAt": "2026-11-28T19:00:00.945Z"
+  "generatedAt": "2026-11-29T19:26:46.467Z"
 }
