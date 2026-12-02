@@ -1,16 +1,21 @@
 {
-  "date": "December 1, 2026",
-  "dayOfWeek": "Tuesday",
+  "date": "December 2, 2026",
+  "dayOfWeek": "Wednesday",
   "usNews": [
     {
-      "title": "Elastic achieves the new AWS Data Competency",
-      "description": "Elastic has been recognized in the new AWS Data Competency in five categories: Data Analytics Platforms; Data Governance and Security; Data Integration and Preparation; Specialized Databases; and BI & Data Visualization.",
-      "url": "https://www.elastic.co/blog/elastic-aws-data-competency"
+      "title": "Elastic Security’s agentic AI for air-gapped SOCs with NVIDIA Nemotron",
+      "description": "Elastic validated a reference architecture that runs AlertZero, Elastic Security’s agentic layer, on-premises, keeping security data and model inference in-house while analysts approve key actions.",
+      "url": "https://www.elastic.co/blog/elastic-security-alertzero-nvidia-nemotron-3-ultra"
     },
     {
-      "title": "Powering partner growth with Elastic Security",
-      "description": "Introducing SPARK (Security Partner Activation for Revenue Kickstart), a framework that accelerates security growth for Elastic partners through flexible business models, role-based training, and rewards, while delivering stronger customer outcomes.",
-      "url": "https://www.elastic.co/blog/security-partner-activation-for-revenue-kickstart"
+      "title": "Expert on the outages at Microsoft, the FAA, and Chase: ‘I do not think this is simply a coincidence’",
+      "description": "Microsoft, the FAA, JPMorgan Chase, United, the NSA, Apple, and Marriott all stumbled between Nov. 12 and 17. Experts say AI is finding flaws faster than old systems can be safely fixed.",
+      "url": "https://fortune.com/2026/12/01/us-system-outages-microsoft-faa-chase-nsa-ai-patching/"
+    },
+    {
+      "title": "Will We All Go Together When We Go?",
+      "description": "Intelligence, consciousness, altruism, rationality, and the difference between AI safety and AI doom.",
+      "url": "https://quillette.com/2026/11/23/will-we-all-go-together-when-we-go-ai-alignment-scott-alexander-doomerism/"
     }
   ],
   "miamiNews": [
@@ -21,8 +26,8 @@
     }
   ],
   "tip": {
-    "title": "The 80/20 Rule for Relationships",
-    "content": "80% of your relationship happiness comes from 20% of your time together. Focus that 20% on quality moments without distractions."
+    "title": "Date Night Idea: Swap Bucket Lists",
+    "content": "Ask your girlfriend to share 3 things on her bucket list you didn't know about. Listen without planning. Then share yours. This creates deeper connection in 15 minutes."
   },
   "actions": [
     {
@@ -42,25 +47,25 @@
     }
   ],
   "article": {
-    "title": "The Founder's Guide to Hiring Your First Team",
-    "source": "Paul Graham Essays",
-    "reason": "As you scale PMC outreach, you'll need help. Start thinking about hiring early.",
-    "url": "http://paulgraham.com"
+    "title": "Data-Driven Decision Making for Startups",
+    "source": "Andreessen Horowitz",
+    "reason": "Using BigQuery and Dataform for PMC metrics. How to turn data into strategy.",
+    "url": "https://a16z.com"
   },
   "weather": {
-    "temp_range": "74-81",
-    "condition": "Light drizzle",
-    "wind": "5 mph",
-    "humidity": "84%",
-    "chance_rain": "55%"
+    "temp_range": "76-82",
+    "condition": "Patchy rain nearby",
+    "wind": "2 mph",
+    "humidity": "88%",
+    "chance_rain": "26%"
   },
   "celebration": null,
   "upcoming": [
     {
       "date": "2026-12-25",
       "event": "Christmas",
-      "daysUntil": 24
+      "daysUntil": 23
     }
   ],
-  "generatedAt": "2026-12-01T00:10:00.232Z"
+  "generatedAt": "2026-12-02T09:09:58.966Z"
 }
