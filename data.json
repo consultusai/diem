@@ -1,21 +1,16 @@
 {
-  "date": "December 2, 2026",
-  "dayOfWeek": "Wednesday",
+  "date": "December 3, 2026",
+  "dayOfWeek": "Thursday",
   "usNews": [
     {
-      "title": "Elastic Security’s agentic AI for air-gapped SOCs with NVIDIA Nemotron",
-      "description": "Elastic validated a reference architecture that runs AlertZero, Elastic Security’s agentic layer, on-premises, keeping security data and model inference in-house while analysts approve key actions.",
-      "url": "https://www.elastic.co/blog/elastic-security-alertzero-nvidia-nemotron-3-ultra"
+      "title": "Bengaluru centre to drive Rakuten’s global AI push, target 30% productivity gains",
+      "description": "Rakuten taps Bengaluru as global AI hub, aiming 30% productivity gains and higher operating income; India centre supports 40 group businesses and AI tools.",
+      "url": "https://timesofindia.indiatimes.com/business/india-business/bengaluru-centre-to-drive-rakutens-global-ai-push-target-30-productivity-gains/articleshow/136361541.cms"
     },
     {
-      "title": "Expert on the outages at Microsoft, the FAA, and Chase: ‘I do not think this is simply a coincidence’",
-      "description": "Microsoft, the FAA, JPMorgan Chase, United, the NSA, Apple, and Marriott all stumbled between Nov. 12 and 17. Experts say AI is finding flaws faster than old systems can be safely fixed.",
-      "url": "https://fortune.com/2026/12/01/us-system-outages-microsoft-faa-chase-nsa-ai-patching/"
-    },
-    {
-      "title": "Will We All Go Together When We Go?",
-      "description": "Intelligence, consciousness, altruism, rationality, and the difference between AI safety and AI doom.",
-      "url": "https://quillette.com/2026/11/23/will-we-all-go-together-when-we-go-ai-alignment-scott-alexander-doomerism/"
+      "title": "AI Has So Many Problems. Local AI Might Solve Them All",
+      "description": "Sick of worrying about hacks and privacy breaches and everything else bedeviling modern AI? Run your models locally instead—free of corporate control.",
+      "url": "https://www.wired.com/story/ai-has-so-many-problems-local-ai-might-solve-them-all/"
     }
   ],
   "miamiNews": [
@@ -47,25 +42,25 @@
     }
   ],
   "article": {
-    "title": "Data-Driven Decision Making for Startups",
-    "source": "Andreessen Horowitz",
-    "reason": "Using BigQuery and Dataform for PMC metrics. How to turn data into strategy.",
-    "url": "https://a16z.com"
+    "title": "Why Relationships Need Boundaries",
+    "source": "The Atlantic",
+    "reason": "With friends visiting for 2 weeks, good reminder to set expectations early.",
+    "url": "https://www.theatlantic.com"
   },
   "weather": {
-    "temp_range": "76-82",
+    "temp_range": "78-82",
     "condition": "Patchy rain nearby",
-    "wind": "2 mph",
-    "humidity": "88%",
-    "chance_rain": "26%"
+    "wind": "9 mph",
+    "humidity": "84%",
+    "chance_rain": "9%"
   },
   "celebration": null,
   "upcoming": [
     {
       "date": "2026-12-25",
       "event": "Christmas",
-      "daysUntil": 23
+      "daysUntil": 22
     }
   ],
-  "generatedAt": "2026-12-02T09:09:58.966Z"
+  "generatedAt": "2026-12-03T13:36:19.176Z"
 }
