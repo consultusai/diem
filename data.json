@@ -1,28 +1,33 @@
 {
-  "date": "December 3, 2026",
-  "dayOfWeek": "Thursday",
+  "date": "December 4, 2026",
+  "dayOfWeek": "Friday",
   "usNews": [
     {
-      "title": "Bengaluru centre to drive Rakuten’s global AI push, target 30% productivity gains",
-      "description": "Rakuten taps Bengaluru as global AI hub, aiming 30% productivity gains and higher operating income; India centre supports 40 group businesses and AI tools.",
-      "url": "https://timesofindia.indiatimes.com/business/india-business/bengaluru-centre-to-drive-rakutens-global-ai-push-target-30-productivity-gains/articleshow/136361541.cms"
+      "title": "Build end-to-end ML workflows with Genie Code",
+      "description": "* Production ML requires more than model training. Teams must also manage features, deployment, automation and monitoring.\r\n* Genie Code helps developers build ML workflows across Databricks, from data preparation and model tuning to serving and MLOps.\r\n* Fol…",
+      "url": "https://www.databricks.com/blog/build-end-end-ml-workflows-genie-code"
     },
     {
-      "title": "AI Has So Many Problems. Local AI Might Solve Them All",
-      "description": "Sick of worrying about hacks and privacy breaches and everything else bedeviling modern AI? Run your models locally instead—free of corporate control.",
-      "url": "https://www.wired.com/story/ai-has-so-many-problems-local-ai-might-solve-them-all/"
+      "title": "ControlMonkey takes on full cloud environment recovery as backups alone fall short",
+      "description": "Cloud configuration disaster recovery company ControlMonkey Ltd. today announced the general availability of cloud recovery orchestration, a new offering for bringing cloud environments back online that combines infrastructure and data recovery in one workflo…",
+      "url": "https://siliconangle.com/2026/12/03/controlmonkey-takes-on-full-cloud-environment-recovery-as-backups-alone-fall-short/"
+    },
+    {
+      "title": "How OpenAlex went from week-long batches to daily releases on Databricks",
+      "description": "* OpenAlex, the free and open catalog of the world's research, moved its entire data pipeline from Postgres and Python scripts to Databricks.\r\n* Improving a big slice of the catalog used to take five to seven days on the old pipeline, and fixes took weeks to …",
+      "url": "https://www.databricks.com/blog/how-openalex-went-week-long-batches-daily-releases-databricks"
     }
   ],
   "miamiNews": [
     {
-      "title": "Miami & South Florida Business News",
-      "description": "Stay connected with the latest business, technology, and lifestyle news from Miami.",
-      "url": "https://www.miamigov.com"
+      "title": "How Serena Williams and Alexis Ohanian built a $500 million business empire: Venture capital, sports investments, luxury real estate and their combined wealth",
+      "description": "Serena Williams and Alexis Ohanian have built a financial legacy that stretches far beyond tennis and technology. The couple has diversified their interests across a number of industries, from Serena Ventures and Seven Seven Six to women’s sports franchises, …",
+      "url": "https://timesofindia.indiatimes.com/sports/international-sports/how-serena-williams-and-alexis-ohanian-built-a-500-million-business-empire-venture-capital-sports-investments-luxury-real-estate-and-their-combined-wealth/articleshow/136413698.cms"
     }
   ],
   "tip": {
-    "title": "Date Night Idea: Swap Bucket Lists",
-    "content": "Ask your girlfriend to share 3 things on her bucket list you didn't know about. Listen without planning. Then share yours. This creates deeper connection in 15 minutes."
+    "title": "The 10-Minute Audit Rule",
+    "content": "Before starting your day, spend 10 minutes reviewing your highest-value tasks. Check how many PMC emails were opened/replied to overnight. This 10 minutes saves 2 hours of scattered work."
   },
   "actions": [
     {
@@ -48,19 +53,19 @@
     "url": "https://www.theatlantic.com"
   },
   "weather": {
-    "temp_range": "78-82",
+    "temp_range": "79-82",
     "condition": "Patchy rain nearby",
-    "wind": "9 mph",
-    "humidity": "84%",
-    "chance_rain": "9%"
+    "wind": "11 mph",
+    "humidity": "74%",
+    "chance_rain": "22%"
   },
   "celebration": null,
   "upcoming": [
     {
       "date": "2026-12-25",
       "event": "Christmas",
-      "daysUntil": 22
+      "daysUntil": 21
     }
   ],
-  "generatedAt": "2026-12-03T13:36:19.176Z"
+  "generatedAt": "2026-12-04T19:47:40.880Z"
 }
