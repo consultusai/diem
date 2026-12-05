@@ -1,33 +1,33 @@
 {
-  "date": "December 4, 2026",
-  "dayOfWeek": "Friday",
+  "date": "December 5, 2026",
+  "dayOfWeek": "Saturday",
   "usNews": [
     {
-      "title": "Build end-to-end ML workflows with Genie Code",
-      "description": "* Production ML requires more than model training. Teams must also manage features, deployment, automation and monitoring.\r\n* Genie Code helps developers build ML workflows across Databricks, from data preparation and model tuning to serving and MLOps.\r\n* Fol…",
-      "url": "https://www.databricks.com/blog/build-end-end-ml-workflows-genie-code"
+      "title": "Pharma, health-techs make a beeline for top AI talent at IITs",
+      "description": "Pharma and health-tech companies are competing with IT services firms for specialised AI talent at IITs. The move comes as drugmakers and healthcare startups explore AI applications in drug discovery, research, workflow automation and patient care.&nbsp;",
+      "url": "https://www.livemint.com/industry/human-resource/iit-placements-campus-hiring-ai-jobs-11796114100064.html"
     },
     {
-      "title": "ControlMonkey takes on full cloud environment recovery as backups alone fall short",
-      "description": "Cloud configuration disaster recovery company ControlMonkey Ltd. today announced the general availability of cloud recovery orchestration, a new offering for bringing cloud environments back online that combines infrastructure and data recovery in one workflo…",
-      "url": "https://siliconangle.com/2026/12/03/controlmonkey-takes-on-full-cloud-environment-recovery-as-backups-alone-fall-short/"
+      "title": "Atlassian and Cursor: From Ticket to Code, Without the Context Switch",
+      "description": "Bring your Jira backlog directly into your IDE and orchestrate coding agents right from your work items—a seamless, bidirectional bridge between planning and building. How many times today have you copied a Jira ticket description into an AI prompt? Every tim…",
+      "url": "https://www.atlassian.com/blog/innovation/cursor-atlassian"
     },
     {
-      "title": "How OpenAlex went from week-long batches to daily releases on Databricks",
-      "description": "* OpenAlex, the free and open catalog of the world's research, moved its entire data pipeline from Postgres and Python scripts to Databricks.\r\n* Improving a big slice of the catalog used to take five to seven days on the old pipeline, and fixes took weeks to …",
-      "url": "https://www.databricks.com/blog/how-openalex-went-week-long-batches-daily-releases-databricks"
+      "title": "Talk to My Agent: Devin Is in the Details",
+      "description": "Gap Inc. rolled out Devin, an agent that fix online bugs and Vêtir secures a patent for its AI wardrobe management platform.",
+      "url": "https://wwd.com/sourcing-journal/industry-news/gap-devin-ai-agent-fynd-samsung-1239479059/"
     }
   ],
   "miamiNews": [
     {
-      "title": "How Serena Williams and Alexis Ohanian built a $500 million business empire: Venture capital, sports investments, luxury real estate and their combined wealth",
-      "description": "Serena Williams and Alexis Ohanian have built a financial legacy that stretches far beyond tennis and technology. The couple has diversified their interests across a number of industries, from Serena Ventures and Seven Seven Six to women’s sports franchises, …",
-      "url": "https://timesofindia.indiatimes.com/sports/international-sports/how-serena-williams-and-alexis-ohanian-built-a-500-million-business-empire-venture-capital-sports-investments-luxury-real-estate-and-their-combined-wealth/articleshow/136413698.cms"
+      "title": "Miami & South Florida Business News",
+      "description": "Stay connected with the latest business, technology, and lifestyle news from Miami.",
+      "url": "https://www.miamigov.com"
     }
   ],
   "tip": {
-    "title": "The 10-Minute Audit Rule",
-    "content": "Before starting your day, spend 10 minutes reviewing your highest-value tasks. Check how many PMC emails were opened/replied to overnight. This 10 minutes saves 2 hours of scattered work."
+    "title": "Team Connection Hack",
+    "content": "Start your next meeting by asking your team one non-work question: 'What's something you learned this week?' Builds psychological safety and shows you care beyond metrics."
   },
   "actions": [
     {
@@ -47,25 +47,25 @@
     }
   ],
   "article": {
-    "title": "Why Relationships Need Boundaries",
-    "source": "The Atlantic",
-    "reason": "With friends visiting for 2 weeks, good reminder to set expectations early.",
-    "url": "https://www.theatlantic.com"
+    "title": "The Cold Email Playbook That Actually Works",
+    "source": "Substack",
+    "reason": "Direct parallel to your PMC outreach. Shows how top SaaS founders personalize at scale.",
+    "url": "https://substack.com"
   },
   "weather": {
-    "temp_range": "79-82",
+    "temp_range": "78-82",
     "condition": "Patchy rain nearby",
-    "wind": "11 mph",
-    "humidity": "74%",
-    "chance_rain": "22%"
+    "wind": "9 mph",
+    "humidity": "75%",
+    "chance_rain": "24%"
   },
   "celebration": null,
   "upcoming": [
     {
       "date": "2026-12-25",
       "event": "Christmas",
-      "daysUntil": 21
+      "daysUntil": 20
     }
   ],
-  "generatedAt": "2026-12-04T19:47:40.880Z"
+  "generatedAt": "2026-12-05T19:25:02.218Z"
 }
