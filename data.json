@@ -1,33 +1,23 @@
 {
-  "date": "December 5, 2026",
-  "dayOfWeek": "Saturday",
+  "date": "December 6, 2026",
+  "dayOfWeek": "Sunday",
   "usNews": [
     {
-      "title": "Pharma, health-techs make a beeline for top AI talent at IITs",
-      "description": "Pharma and health-tech companies are competing with IT services firms for specialised AI talent at IITs. The move comes as drugmakers and healthcare startups explore AI applications in drug discovery, research, workflow automation and patient care.&nbsp;",
-      "url": "https://www.livemint.com/industry/human-resource/iit-placements-campus-hiring-ai-jobs-11796114100064.html"
-    },
-    {
-      "title": "Atlassian and Cursor: From Ticket to Code, Without the Context Switch",
-      "description": "Bring your Jira backlog directly into your IDE and orchestrate coding agents right from your work items—a seamless, bidirectional bridge between planning and building. How many times today have you copied a Jira ticket description into an AI prompt? Every tim…",
-      "url": "https://www.atlassian.com/blog/innovation/cursor-atlassian"
-    },
-    {
-      "title": "Talk to My Agent: Devin Is in the Details",
-      "description": "Gap Inc. rolled out Devin, an agent that fix online bugs and Vêtir secures a patent for its AI wardrobe management platform.",
-      "url": "https://wwd.com/sourcing-journal/industry-news/gap-devin-ai-agent-fynd-samsung-1239479059/"
+      "title": "Friday Links #48: JavaScript Releases, AI and Dev Tools",
+      "description": "Friday Links #48: Fresh Updates from the Web Ecosystem",
+      "url": "https://jsdevspace.substack.com/p/friday-links-48-javascript-releases"
     }
   ],
   "miamiNews": [
     {
-      "title": "Miami & South Florida Business News",
-      "description": "Stay connected with the latest business, technology, and lifestyle news from Miami.",
-      "url": "https://www.miamigov.com"
+      "title": "Elizabeth Holmes' Partner Billy Evans Faces Backlash Over Trump Golf Club Job — as Pardon Rumors Swirl: 'They Are Just Pawn Shops for Pardons'",
+      "description": "Billy Evans is scheduled to emcee a Dec. 17 charity auction at Trump International Golf Club in West Palm Beach",
+      "url": "https://radaronline.com/p/elizabeth-holmes-partner-billy-evans-faces-backlash-over-trump-golf-club-job-as-pardon-rumors-swirl-they-are-just-pawn-shops-for-pardons/"
     }
   ],
   "tip": {
-    "title": "Team Connection Hack",
-    "content": "Start your next meeting by asking your team one non-work question: 'What's something you learned this week?' Builds psychological safety and shows you care beyond metrics."
+    "title": "Date Night Idea: Swap Bucket Lists",
+    "content": "Ask your girlfriend to share 3 things on her bucket list you didn't know about. Listen without planning. Then share yours. This creates deeper connection in 15 minutes."
   },
   "actions": [
     {
@@ -47,25 +37,25 @@
     }
   ],
   "article": {
-    "title": "The Cold Email Playbook That Actually Works",
-    "source": "Substack",
-    "reason": "Direct parallel to your PMC outreach. Shows how top SaaS founders personalize at scale.",
-    "url": "https://substack.com"
+    "title": "Why Relationships Need Boundaries",
+    "source": "The Atlantic",
+    "reason": "With friends visiting for 2 weeks, good reminder to set expectations early.",
+    "url": "https://www.theatlantic.com"
   },
   "weather": {
-    "temp_range": "78-82",
-    "condition": "Patchy rain nearby",
+    "temp_range": "77-82",
+    "condition": "Sunny",
     "wind": "9 mph",
-    "humidity": "75%",
-    "chance_rain": "24%"
+    "humidity": "69%",
+    "chance_rain": "10%"
   },
   "celebration": null,
   "upcoming": [
     {
       "date": "2026-12-25",
       "event": "Christmas",
-      "daysUntil": 20
+      "daysUntil": 19
     }
   ],
-  "generatedAt": "2026-12-05T19:25:02.218Z"
+  "generatedAt": "2026-12-06T19:24:24.074Z"
 }
