@@ -1,23 +1,33 @@
 {
-  "date": "December 6, 2026",
-  "dayOfWeek": "Sunday",
+  "date": "December 8, 2026",
+  "dayOfWeek": "Tuesday",
   "usNews": [
     {
-      "title": "Friday Links #48: JavaScript Releases, AI and Dev Tools",
-      "description": "Friday Links #48: Fresh Updates from the Web Ecosystem",
-      "url": "https://jsdevspace.substack.com/p/friday-links-48-javascript-releases"
+      "title": "Latest Developments in AI and Machine Learning",
+      "description": "Stay updated with the newest breakthroughs in artificial intelligence, machine learning, and automation.",
+      "url": "https://ai.google.com"
+    },
+    {
+      "title": "Data Engineering and Analytics News",
+      "description": "Explore the latest tools, techniques, and best practices in data engineering and business analytics.",
+      "url": "https://www.dataengineeringweekly.com"
+    },
+    {
+      "title": "Startup Trends and Business Insights",
+      "description": "Learn about what's happening in the startup ecosystem and entrepreneur success stories.",
+      "url": "https://techcrunch.com"
     }
   ],
   "miamiNews": [
     {
-      "title": "Elizabeth Holmes' Partner Billy Evans Faces Backlash Over Trump Golf Club Job — as Pardon Rumors Swirl: 'They Are Just Pawn Shops for Pardons'",
-      "description": "Billy Evans is scheduled to emcee a Dec. 17 charity auction at Trump International Golf Club in West Palm Beach",
-      "url": "https://radaronline.com/p/elizabeth-holmes-partner-billy-evans-faces-backlash-over-trump-golf-club-job-as-pardon-rumors-swirl-they-are-just-pawn-shops-for-pardons/"
+      "title": "Miami & South Florida Business News",
+      "description": "Stay connected with the latest business, technology, and lifestyle news from Miami.",
+      "url": "https://www.miamigov.com"
     }
   ],
   "tip": {
-    "title": "Date Night Idea: Swap Bucket Lists",
-    "content": "Ask your girlfriend to share 3 things on her bucket list you didn't know about. Listen without planning. Then share yours. This creates deeper connection in 15 minutes."
+    "title": "Team Connection Hack",
+    "content": "Start your next meeting by asking your team one non-work question: 'What's something you learned this week?' Builds psychological safety and shows you care beyond metrics."
   },
   "actions": [
     {
@@ -37,25 +47,25 @@
     }
   ],
   "article": {
-    "title": "Why Relationships Need Boundaries",
-    "source": "The Atlantic",
-    "reason": "With friends visiting for 2 weeks, good reminder to set expectations early.",
-    "url": "https://www.theatlantic.com"
+    "title": "Data-Driven Decision Making for Startups",
+    "source": "Andreessen Horowitz",
+    "reason": "Using BigQuery and Dataform for PMC metrics. How to turn data into strategy.",
+    "url": "https://a16z.com"
   },
   "weather": {
-    "temp_range": "77-82",
-    "condition": "Sunny",
-    "wind": "9 mph",
-    "humidity": "69%",
-    "chance_rain": "10%"
+    "temp_range": "76-83",
+    "condition": "Patchy rain nearby",
+    "wind": "7 mph",
+    "humidity": "80%",
+    "chance_rain": "22%"
   },
   "celebration": null,
   "upcoming": [
     {
       "date": "2026-12-25",
       "event": "Christmas",
-      "daysUntil": 19
+      "daysUntil": 17
     }
   ],
-  "generatedAt": "2026-12-06T19:24:24.074Z"
+  "generatedAt": "2026-12-08T00:36:57.454Z"
 }
