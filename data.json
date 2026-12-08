@@ -3,19 +3,19 @@
   "dayOfWeek": "Tuesday",
   "usNews": [
     {
-      "title": "Latest Developments in AI and Machine Learning",
-      "description": "Stay updated with the newest breakthroughs in artificial intelligence, machine learning, and automation.",
-      "url": "https://ai.google.com"
+      "title": "What Is a Marketing Engineer & How Are They Reshaping Marketing in 2027",
+      "description": "Key Takeaways What is a Marketing Engineer? A marketing engineer is a marketer who builds automations, AI workflows, and agents for repeated marketing work. The marketer still owns the strategy, the judgment, and the final call. Google’s Marvin Chow called ma…",
+      "url": "https://neilpatel.com/blog/what-is-a-marketing-engineer/"
     },
     {
-      "title": "Data Engineering and Analytics News",
-      "description": "Explore the latest tools, techniques, and best practices in data engineering and business analytics.",
-      "url": "https://www.dataengineeringweekly.com"
+      "title": "Chainalysis Pays $100 Million for Blockchain Firm Gen Labs",
+      "description": "Chainalysis says it has acquired Israeli blockchain infrastructure startup Gen Labs. The deal is designed to help Chainalysis as it tries to offer “defenders a shared view of how adversaries fund, coordinate, and manage cyber operations on-chain,” the company…",
+      "url": "https://www.pymnts.com/blockchain/2026/chainalysis-pays-100-million-for-blockchain-firm-gen-labs/"
     },
     {
-      "title": "Startup Trends and Business Insights",
-      "description": "Learn about what's happening in the startup ecosystem and entrepreneur success stories.",
-      "url": "https://techcrunch.com"
+      "title": "How Verana Health accelerated clinical research and patient treatments with Databricks Genie",
+      "description": "* Verana Health built Agent Claire for Life Sciences on Databricks Genie Agents, enabling life sciences teams to explore regulatory-grade real-world data in natural language.\r\n* Genie Agents run on Unity Catalog governance and deploy as code with Declarative …",
+      "url": "https://www.databricks.com/blog/how-verana-health-accelerated-clinical-research-and-patient-treatments-databricks-genie"
     }
   ],
   "miamiNews": [
@@ -26,8 +26,8 @@
     }
   ],
   "tip": {
-    "title": "Team Connection Hack",
-    "content": "Start your next meeting by asking your team one non-work question: 'What's something you learned this week?' Builds psychological safety and shows you care beyond metrics."
+    "title": "Batch Your Email Reviews",
+    "content": "Check emails at 9 AM, 12 PM, 3 PM instead of constantly. Reduces context-switching and lets you focus on deep work."
   },
   "actions": [
     {
@@ -47,17 +47,17 @@
     }
   ],
   "article": {
-    "title": "Data-Driven Decision Making for Startups",
-    "source": "Andreessen Horowitz",
-    "reason": "Using BigQuery and Dataform for PMC metrics. How to turn data into strategy.",
-    "url": "https://a16z.com"
+    "title": "The Founder's Guide to Hiring Your First Team",
+    "source": "Paul Graham Essays",
+    "reason": "As you scale PMC outreach, you'll need help. Start thinking about hiring early.",
+    "url": "http://paulgraham.com"
   },
   "weather": {
-    "temp_range": "76-83",
-    "condition": "Patchy rain nearby",
-    "wind": "7 mph",
-    "humidity": "80%",
-    "chance_rain": "22%"
+    "temp_range": "74-82",
+    "condition": "Sunny",
+    "wind": "6 mph",
+    "humidity": "68%",
+    "chance_rain": "30%"
   },
   "celebration": null,
   "upcoming": [
@@ -67,5 +67,5 @@
       "daysUntil": 17
     }
   ],
-  "generatedAt": "2026-12-08T00:36:57.454Z"
+  "generatedAt": "2026-12-08T22:29:06.857Z"
 }
