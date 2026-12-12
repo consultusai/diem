@@ -1,7 +1,23 @@
 {
-  "date": "December 11, 2026",
-  "dayOfWeek": "Friday",
-  "usNews": [],
+  "date": "December 12, 2026",
+  "dayOfWeek": "Saturday",
+  "usNews": [
+    {
+      "title": "Latest Developments in AI and Machine Learning",
+      "description": "Stay updated with the newest breakthroughs in artificial intelligence, machine learning, and automation.",
+      "url": "https://ai.google.com"
+    },
+    {
+      "title": "Data Engineering and Analytics News",
+      "description": "Explore the latest tools, techniques, and best practices in data engineering and business analytics.",
+      "url": "https://www.dataengineeringweekly.com"
+    },
+    {
+      "title": "Startup Trends and Business Insights",
+      "description": "Learn about what's happening in the startup ecosystem and entrepreneur success stories.",
+      "url": "https://techcrunch.com"
+    }
+  ],
   "miamiNews": [
     {
       "title": "Miami & South Florida Business News",
@@ -10,8 +26,8 @@
     }
   ],
   "tip": {
-    "title": "Team Connection Hack",
-    "content": "Start your next meeting by asking your team one non-work question: 'What's something you learned this week?' Builds psychological safety and shows you care beyond metrics."
+    "title": "The 10-Minute Audit Rule",
+    "content": "Before starting your day, spend 10 minutes reviewing your highest-value tasks. Check how many PMC emails were opened/replied to overnight. This 10 minutes saves 2 hours of scattered work."
   },
   "actions": [
     {
@@ -37,19 +53,19 @@
     "url": "https://www.theatlantic.com"
   },
   "weather": {
-    "temp_range": "75-84",
-    "condition": "Clear ",
-    "wind": "12 mph",
-    "humidity": "79%",
-    "chance_rain": "10%"
+    "temp_range": "63-71",
+    "condition": "Cloudy ",
+    "wind": "8 mph",
+    "humidity": "58%",
+    "chance_rain": "7%"
   },
   "celebration": null,
   "upcoming": [
     {
       "date": "2026-12-25",
       "event": "Christmas",
-      "daysUntil": 14
+      "daysUntil": 13
     }
   ],
-  "generatedAt": "2026-12-11T04:31:05.333Z"
+  "generatedAt": "2026-12-12T04:21:29.849Z"
 }
