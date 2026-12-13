@@ -1,6 +1,6 @@
 {
-  "date": "December 12, 2026",
-  "dayOfWeek": "Saturday",
+  "date": "December 13, 2026",
+  "dayOfWeek": "Sunday",
   "usNews": [
     {
       "title": "Latest Developments in AI and Machine Learning",
@@ -26,8 +26,8 @@
     }
   ],
   "tip": {
-    "title": "The 10-Minute Audit Rule",
-    "content": "Before starting your day, spend 10 minutes reviewing your highest-value tasks. Check how many PMC emails were opened/replied to overnight. This 10 minutes saves 2 hours of scattered work."
+    "title": "Team Connection Hack",
+    "content": "Start your next meeting by asking your team one non-work question: 'What's something you learned this week?' Builds psychological safety and shows you care beyond metrics."
   },
   "actions": [
     {
@@ -47,25 +47,25 @@
     }
   ],
   "article": {
-    "title": "Why Relationships Need Boundaries",
-    "source": "The Atlantic",
-    "reason": "With friends visiting for 2 weeks, good reminder to set expectations early.",
-    "url": "https://www.theatlantic.com"
+    "title": "How to Build a $1M Consulting Business",
+    "source": "First Round Review",
+    "reason": "Directly relevant to scaling your consulting practice. Real numbers on positioning and pricing.",
+    "url": "https://firstround.com"
   },
   "weather": {
-    "temp_range": "63-71",
+    "temp_range": "61-76",
     "condition": "Cloudy ",
-    "wind": "8 mph",
-    "humidity": "58%",
-    "chance_rain": "7%"
+    "wind": "12 mph",
+    "humidity": "59%",
+    "chance_rain": "8%"
   },
   "celebration": null,
   "upcoming": [
     {
       "date": "2026-12-25",
       "event": "Christmas",
-      "daysUntil": 13
+      "daysUntil": 12
     }
   ],
-  "generatedAt": "2026-12-12T04:21:29.849Z"
+  "generatedAt": "2026-12-13T03:03:15.498Z"
 }
