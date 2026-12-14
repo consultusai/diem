@@ -1,6 +1,6 @@
 {
-  "date": "December 13, 2026",
-  "dayOfWeek": "Sunday",
+  "date": "December 14, 2026",
+  "dayOfWeek": "Monday",
   "usNews": [
     {
       "title": "Latest Developments in AI and Machine Learning",
@@ -20,14 +20,14 @@
   ],
   "miamiNews": [
     {
-      "title": "Miami & South Florida Business News",
-      "description": "Stay connected with the latest business, technology, and lifestyle news from Miami.",
-      "url": "https://www.miamigov.com"
+      "title": "What awaits Micheál Martin as he heads to Trump’s golf resort for a testy G20 summit?",
+      "description": "Deregulation, AI and the Blue Monster golf course are on the Taoiseach’s agenda this week.",
+      "url": "https://www.thejournal.ie/micheal-martin-g20-summit-miami-florida-preview-7252846-Dec2026/"
     }
   ],
   "tip": {
-    "title": "Team Connection Hack",
-    "content": "Start your next meeting by asking your team one non-work question: 'What's something you learned this week?' Builds psychological safety and shows you care beyond metrics."
+    "title": "Batch Your Email Reviews",
+    "content": "Check emails at 9 AM, 12 PM, 3 PM instead of constantly. Reduces context-switching and lets you focus on deep work."
   },
   "actions": [
     {
@@ -47,25 +47,25 @@
     }
   ],
   "article": {
-    "title": "How to Build a $1M Consulting Business",
-    "source": "First Round Review",
-    "reason": "Directly relevant to scaling your consulting practice. Real numbers on positioning and pricing.",
-    "url": "https://firstround.com"
+    "title": "Why Relationships Need Boundaries",
+    "source": "The Atlantic",
+    "reason": "With friends visiting for 2 weeks, good reminder to set expectations early.",
+    "url": "https://www.theatlantic.com"
   },
   "weather": {
-    "temp_range": "61-76",
-    "condition": "Cloudy ",
-    "wind": "12 mph",
-    "humidity": "59%",
-    "chance_rain": "8%"
+    "temp_range": "75-80",
+    "condition": "Light rain shower",
+    "wind": "15 mph",
+    "humidity": "82%",
+    "chance_rain": "14%"
   },
   "celebration": null,
   "upcoming": [
     {
       "date": "2026-12-25",
       "event": "Christmas",
-      "daysUntil": 12
+      "daysUntil": 11
     }
   ],
-  "generatedAt": "2026-12-13T03:03:15.498Z"
+  "generatedAt": "2026-12-14T02:32:40.368Z"
 }
