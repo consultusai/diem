@@ -1,28 +1,23 @@
 {
-  "date": "December 14, 2026",
-  "dayOfWeek": "Monday",
+  "date": "December 15, 2026",
+  "dayOfWeek": "Tuesday",
   "usNews": [
     {
-      "title": "Latest Developments in AI and Machine Learning",
-      "description": "Stay updated with the newest breakthroughs in artificial intelligence, machine learning, and automation.",
-      "url": "https://ai.google.com"
+      "title": "Meet Noam Shazeer, the Google engineer who helped create the Transformer technology powering ChatGPT and Gemini, whose chatbot Google once refused to launch, paid $2.7 billion to bring back, and who has now joined OpenAI",
+      "description": "Noam Shazeer, one of the co-authors of the groundbreaking 2017 research paper Attention Is All You Need, has joined OpenAI after a remarkable journey across Silicon Valley. The former Google engineer co-founded Character.AI after Google declined to release hi…",
+      "url": "https://timesofindia.indiatimes.com/education/news/meet-noam-shazeer-the-google-engineer-who-helped-create-the-transformer-technology-powering-chatgpt-and-gemini-whose-chatbot-google-once-refused-to-launch-paid-2-7-billion-to-bring-back-and-who-has-now-joined-openai/articleshow/136720804.cms"
     },
     {
-      "title": "Data Engineering and Analytics News",
-      "description": "Explore the latest tools, techniques, and best practices in data engineering and business analytics.",
-      "url": "https://www.dataengineeringweekly.com"
-    },
-    {
-      "title": "Startup Trends and Business Insights",
-      "description": "Learn about what's happening in the startup ecosystem and entrepreneur success stories.",
-      "url": "https://techcrunch.com"
+      "title": "Microsoft outage: Company claims full recovery; says that 'affected resources had recovered and the rate of new failures at ...'",
+      "description": "Microsoft has restored Azure services on December 14 after a storage outage disrupted customers across multiple regions. The disruption began on December 13, causing failed storage operations, higher latency and intermittent availability for some customers. D…",
+      "url": "https://timesofindia.indiatimes.com/technology/tech-news/microsoft-outage-company-claims-full-recovery-says-that-affected-resources-had-recovered-and-the-rate-of-new-failures-at-/articleshow/136718166.cms"
     }
   ],
   "miamiNews": [
     {
-      "title": "What awaits Micheál Martin as he heads to Trump’s golf resort for a testy G20 summit?",
-      "description": "Deregulation, AI and the Blue Monster golf course are on the Taoiseach’s agenda this week.",
-      "url": "https://www.thejournal.ie/micheal-martin-g20-summit-miami-florida-preview-7252846-Dec2026/"
+      "title": "Follow IBM's lead on H-1B visas, stop sponsorship: JD Vance to US firms",
+      "description": "JD Vance praised IBM CEO Arvind Krishna for ending H-1B visa sponsorship for most consulting roles, urging other US companies to prioritise American workers",
+      "url": "https://www.business-standard.com/immigration/follow-ibm-s-lead-on-h-1b-visas-stop-sponsorship-jd-vance-to-us-firms-126121400279_1.html"
     }
   ],
   "tip": {
@@ -53,19 +48,19 @@
     "url": "https://www.theatlantic.com"
   },
   "weather": {
-    "temp_range": "75-80",
-    "condition": "Light rain shower",
-    "wind": "15 mph",
-    "humidity": "82%",
-    "chance_rain": "14%"
+    "temp_range": "71-79",
+    "condition": "Patchy rain nearby",
+    "wind": "10 mph",
+    "humidity": "87%",
+    "chance_rain": "60%"
   },
   "celebration": null,
   "upcoming": [
     {
       "date": "2026-12-25",
       "event": "Christmas",
-      "daysUntil": 11
+      "daysUntil": 10
     }
   ],
-  "generatedAt": "2026-12-14T02:32:40.368Z"
+  "generatedAt": "2026-12-15T08:47:23.318Z"
 }
