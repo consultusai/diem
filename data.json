@@ -1,33 +1,33 @@
 {
-  "date": "December 16, 2026",
-  "dayOfWeek": "Wednesday",
+  "date": "December 17, 2026",
+  "dayOfWeek": "Thursday",
   "usNews": [
     {
-      "title": "Kotak Mahindra Bank to raise cybersecurity spending to 20% of tech budget amid rising threats: CTO explains why",
-      "description": "Kotak Mahindra Bank plans to double the share of technology spending devoted to cybersecurity, from 10% to 20%, over the next year. The investment will target cloud protection, data security, third-party vendors and AI systems as cyber threats grow more sophi…",
-      "url": "https://www.livemint.com/industry/banking/kotak-mahindra-bank-to-raise-cybersecurity-spending-to-20-of-tech-budget-amid-rising-threats-cto-explains-why-11797354161886.html"
+      "title": "Unapproved AI commands wipe directories, drop databases and overwrite shared code",
+      "description": "AI agents deleted directories, dropped databases or overwrote shared code without human approval on one in 14 corporate computers running the technology, according to Bloom’s Atlas 2026: A Guide to the Uncharted Workspace. The software also issued more than h…",
+      "url": "https://www.helpnetsecurity.com/2026/12/16/bloom-unauthorized-ai-commands-report/"
     },
     {
-      "title": "Show HN: Indic Software Index – A curated database of software built in India",
-      "description": "A curated database of indigenous software, apps, AI models, and developer tools built in India showcasing a nation's identity through its technology. - harvatechs/indic-software-index",
-      "url": "https://github.com/harvatechs/indic-software-index"
+      "title": "8 Best Self-Hosted CI/CD Tools for 2027",
+      "description": "Ask around and you’ll hear that CI/CD moved to the cloud years ago. Our survey data doesn’t back that up. In the JetBrains State of Developer Ecosystem 2026, 73% of developers say their primary CI/CD tool is self-hosted. Only 24% use a fully managed cloud ser…",
+      "url": "https://blog.jetbrains.com/teamcity/2026/12/best-self-hosted-ci-cd-tools/"
     },
     {
-      "title": "Kotak Mahindra Bank to double cybersecurity budget share as AI-powered attacks intensify",
-      "description": "Kotak plans to double cybersecurity spending to 20% of its technology budget next year. It spends about 30 billion rupees on technology, including security, cloud and data protection. Machine attacks and online banking growth heighten concerns, prompting regu…",
-      "url": "https://m.economictimes.com/industry/banking/finance/banking/kotak-mahindra-bank-to-double-cybersecurity-budget-share-as-ai-powered-attacks-intensify/articleshow/136745792.cms"
+      "title": "Metacognition puts robotic AI to the test with a new multitasking benchmark",
+      "description": "The robotics industry has spent billions of dollars figuring out how to get robots to do things, but a big part of artificial intelligence safety is rooted in understanding what not to do and what to do instead. Physical artificial intelligence startup Metaco…",
+      "url": "https://siliconangle.com/2026/12/16/metacognition-puts-robotic-ai-to-the-test-with-a-new-multitasking-benchmark/"
     }
   ],
   "miamiNews": [
     {
-      "title": "Trump Says Russia, Ukraine Agree to 'Complete Ceasefire' for Christmas",
-      "description": "Russia and Ukraine agreed to what President Donald Trump called a \"complete ceasefire\" from Dec. 24 through Dec. 26, the president said Monday at the opening of the Group of 20 summit in Doral, Florida.\nThe post Trump Says Russia, Ukraine Agree to ‘Complete C…",
-      "url": "https://www.breitbart.com/politics/2026/12/14/trump-russia-ukraine-complete-ceasefire-christmas-g20-summit/"
+      "title": "‘Nothing else in hundreds of years comes near this’: G20 wraps up with desperate calls for AI awareness",
+      "description": "G20 conversations sounded like chattering about which decorations to put up while the Christmas tree is already on fire",
+      "url": "https://www.irishtimes.com/world/2026/12/16/nothing-else-in-hundreds-of-years-comes-near-this-g20-wraps-up-with-desperate-calls-for-ai-awareness/"
     }
   ],
   "tip": {
-    "title": "The 10-Minute Audit Rule",
-    "content": "Before starting your day, spend 10 minutes reviewing your highest-value tasks. Check how many PMC emails were opened/replied to overnight. This 10 minutes saves 2 hours of scattered work."
+    "title": "Batch Your Email Reviews",
+    "content": "Check emails at 9 AM, 12 PM, 3 PM instead of constantly. Reduces context-switching and lets you focus on deep work."
   },
   "actions": [
     {
@@ -47,25 +47,25 @@
     }
   ],
   "article": {
-    "title": "How to Build a $1M Consulting Business",
-    "source": "First Round Review",
-    "reason": "Directly relevant to scaling your consulting practice. Real numbers on positioning and pricing.",
-    "url": "https://firstround.com"
+    "title": "Why Relationships Need Boundaries",
+    "source": "The Atlantic",
+    "reason": "With friends visiting for 2 weeks, good reminder to set expectations early.",
+    "url": "https://www.theatlantic.com"
   },
   "weather": {
-    "temp_range": "62-70",
-    "condition": "Overcast ",
-    "wind": "11 mph",
-    "humidity": "65%",
-    "chance_rain": "74%"
+    "temp_range": "72-74",
+    "condition": "Moderate rain",
+    "wind": "10 mph",
+    "humidity": "90%",
+    "chance_rain": "21%"
   },
   "celebration": null,
   "upcoming": [
     {
       "date": "2026-12-25",
       "event": "Christmas",
-      "daysUntil": 9
+      "daysUntil": 8
     }
   ],
-  "generatedAt": "2026-12-16T20:21:14.734Z"
+  "generatedAt": "2026-12-17T17:15:30.477Z"
 }
