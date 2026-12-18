@@ -1,33 +1,33 @@
 {
-  "date": "December 17, 2026",
-  "dayOfWeek": "Thursday",
+  "date": "December 18, 2026",
+  "dayOfWeek": "Friday",
   "usNews": [
     {
-      "title": "Unapproved AI commands wipe directories, drop databases and overwrite shared code",
-      "description": "AI agents deleted directories, dropped databases or overwrote shared code without human approval on one in 14 corporate computers running the technology, according to Bloom’s Atlas 2026: A Guide to the Uncharted Workspace. The software also issued more than h…",
-      "url": "https://www.helpnetsecurity.com/2026/12/16/bloom-unauthorized-ai-commands-report/"
+      "title": "Business automation startup Solid raises $6M for autonomous AI agents",
+      "description": "Business automation startup Solid, which builds autonomous artificial intelligence agents to run company operations from end to end, today announced that it has raised $6 million in new funding to expand its agents’ capabilities and grow its team. Based in Sa…",
+      "url": "https://siliconangle.com/2026/12/17/business-automation-startup-solid-raises-6m-for-autonomous-ai-agents/"
     },
     {
-      "title": "8 Best Self-Hosted CI/CD Tools for 2027",
-      "description": "Ask around and you’ll hear that CI/CD moved to the cloud years ago. Our survey data doesn’t back that up. In the JetBrains State of Developer Ecosystem 2026, 73% of developers say their primary CI/CD tool is self-hosted. Only 24% use a fully managed cloud ser…",
-      "url": "https://blog.jetbrains.com/teamcity/2026/12/best-self-hosted-ci-cd-tools/"
+      "title": "From data to intelligence: How HPE AI Factory with NVIDIA turns AI ambition into business advantage",
+      "description": "SPONSORED FEATURE: Most organizations aren't short of AI ambition. The challenge is to get AI out of the lab and into the business.",
+      "url": "https://www.theregister.com/ai-and-ml/2026/12/17/sponsored-from-data-to-intelligence-how-hpe-ai-factory-with-nvidia-turns-ai-ambition-into-business-advantage/5316786"
     },
     {
-      "title": "Metacognition puts robotic AI to the test with a new multitasking benchmark",
-      "description": "The robotics industry has spent billions of dollars figuring out how to get robots to do things, but a big part of artificial intelligence safety is rooted in understanding what not to do and what to do instead. Physical artificial intelligence startup Metaco…",
-      "url": "https://siliconangle.com/2026/12/16/metacognition-puts-robotic-ai-to-the-test-with-a-new-multitasking-benchmark/"
+      "title": "AI context explained: From customer data to smarter AI",
+      "description": "A sales rep who asks an AI tool to draft a follow-up gets a different answer depending on the AI context it has to work with. That context is the customer data, instructions, and history the model uses to produce a relevant output. According to McKinsey’s The…",
+      "url": "https://blog.hubspot.com/sales/ai-context"
     }
   ],
   "miamiNews": [
     {
-      "title": "‘Nothing else in hundreds of years comes near this’: G20 wraps up with desperate calls for AI awareness",
-      "description": "G20 conversations sounded like chattering about which decorations to put up while the Christmas tree is already on fire",
-      "url": "https://www.irishtimes.com/world/2026/12/16/nothing-else-in-hundreds-of-years-comes-near-this-g20-wraps-up-with-desperate-calls-for-ai-awareness/"
+      "title": "Miami & South Florida Business News",
+      "description": "Stay connected with the latest business, technology, and lifestyle news from Miami.",
+      "url": "https://www.miamigov.com"
     }
   ],
   "tip": {
-    "title": "Batch Your Email Reviews",
-    "content": "Check emails at 9 AM, 12 PM, 3 PM instead of constantly. Reduces context-switching and lets you focus on deep work."
+    "title": "Team Connection Hack",
+    "content": "Start your next meeting by asking your team one non-work question: 'What's something you learned this week?' Builds psychological safety and shows you care beyond metrics."
   },
   "actions": [
     {
@@ -47,25 +47,25 @@
     }
   ],
   "article": {
-    "title": "Why Relationships Need Boundaries",
-    "source": "The Atlantic",
-    "reason": "With friends visiting for 2 weeks, good reminder to set expectations early.",
-    "url": "https://www.theatlantic.com"
+    "title": "How to Build a $1M Consulting Business",
+    "source": "First Round Review",
+    "reason": "Directly relevant to scaling your consulting practice. Real numbers on positioning and pricing.",
+    "url": "https://firstround.com"
   },
   "weather": {
     "temp_range": "72-74",
-    "condition": "Moderate rain",
-    "wind": "10 mph",
-    "humidity": "90%",
-    "chance_rain": "21%"
+    "condition": "Light rain shower",
+    "wind": "13 mph",
+    "humidity": "86%",
+    "chance_rain": "33%"
   },
   "celebration": null,
   "upcoming": [
     {
       "date": "2026-12-25",
       "event": "Christmas",
-      "daysUntil": 8
+      "daysUntil": 7
     }
   ],
-  "generatedAt": "2026-12-17T17:15:30.477Z"
+  "generatedAt": "2026-12-18T16:50:45.744Z"
 }
