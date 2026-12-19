@@ -1,33 +1,33 @@
 {
-  "date": "December 18, 2026",
-  "dayOfWeek": "Friday",
+  "date": "December 19, 2026",
+  "dayOfWeek": "Saturday",
   "usNews": [
     {
-      "title": "Business automation startup Solid raises $6M for autonomous AI agents",
-      "description": "Business automation startup Solid, which builds autonomous artificial intelligence agents to run company operations from end to end, today announced that it has raised $6 million in new funding to expand its agents’ capabilities and grow its team. Based in Sa…",
-      "url": "https://siliconangle.com/2026/12/17/business-automation-startup-solid-raises-6m-for-autonomous-ai-agents/"
+      "title": "2027 tech predictions: what database experts expect from AI, careers, security, and more",
+      "description": "Five database and tech experts share what surprised them in 2026, what will matter in 2027, and which AI bets are safe or overhyped.…\nThe post 2027 tech predictions: what database experts expect from AI, careers, security, and more appeared first on Simple Ta…",
+      "url": "https://www.red-gate.com/simple-talk/opinion/editorials/2027-tech-predictions-database-experts-ai/"
     },
     {
-      "title": "From data to intelligence: How HPE AI Factory with NVIDIA turns AI ambition into business advantage",
-      "description": "SPONSORED FEATURE: Most organizations aren't short of AI ambition. The challenge is to get AI out of the lab and into the business.",
-      "url": "https://www.theregister.com/ai-and-ml/2026/12/17/sponsored-from-data-to-intelligence-how-hpe-ai-factory-with-nvidia-turns-ai-ambition-into-business-advantage/5316786"
+      "title": "Cursor vs. GitHub Copilot vs. Windsurf for Data Science: Here’s My Verdict",
+      "description": "The AI coding tool space has never been more crowded, and for data scientists, picking the wrong one costs real time. Here’s a direct comparison of the three leading contenders in 2026.",
+      "url": "https://www.kdnuggets.com/cursor-vs-github-copilot-vs-windsurf-for-data-science-heres-my-verdict"
     },
     {
-      "title": "AI context explained: From customer data to smarter AI",
-      "description": "A sales rep who asks an AI tool to draft a follow-up gets a different answer depending on the AI context it has to work with. That context is the customer data, instructions, and history the model uses to produce a relevant output. According to McKinsey’s The…",
-      "url": "https://blog.hubspot.com/sales/ai-context"
+      "title": "Forget Terminators: The Real AI Singularity Makes Dumb People Dangerous",
+      "description": "Forget Terminators: The Real AI Singularity Makes Dumb People Dangerous\n\n Authored by Brandon Smith via Alt-Market.us\r\nAI And The Apocalyptic Threat Of Dumb People With Digital Power\r\nWhen tech futurists and globalist institutions pontificate about the rise o…",
+      "url": "https://www.zerohedge.com/ai/ai-and-apocalyptic-threat-dumb-people-digital-power"
     }
   ],
   "miamiNews": [
     {
-      "title": "Miami & South Florida Business News",
-      "description": "Stay connected with the latest business, technology, and lifestyle news from Miami.",
-      "url": "https://www.miamigov.com"
+      "title": "Trump’s Defeat Over The Epstein Files May Signal A Weakening Grip On His Own Party",
+      "description": "The dramatic rebuke from a Congress still controlled by Republicans shows the president’s waning grip on the national agenda as he enters his presidency’s lame-duck period.",
+      "url": "https://www.huffpost.com/entry/trumps-defeat-epstein-weak-gop_n_6b252b66e4b01f3795688feb"
     }
   ],
   "tip": {
-    "title": "Team Connection Hack",
-    "content": "Start your next meeting by asking your team one non-work question: 'What's something you learned this week?' Builds psychological safety and shows you care beyond metrics."
+    "title": "One Thing Rule for Productivity",
+    "content": "Pick ONE main goal per day. Everything else is bonus. This week: Guest bedroom revamp. This month: Scale PMC outreach."
   },
   "actions": [
     {
@@ -47,25 +47,25 @@
     }
   ],
   "article": {
-    "title": "How to Build a $1M Consulting Business",
-    "source": "First Round Review",
-    "reason": "Directly relevant to scaling your consulting practice. Real numbers on positioning and pricing.",
-    "url": "https://firstround.com"
+    "title": "Data-Driven Decision Making for Startups",
+    "source": "Andreessen Horowitz",
+    "reason": "Using BigQuery and Dataform for PMC metrics. How to turn data into strategy.",
+    "url": "https://a16z.com"
   },
   "weather": {
-    "temp_range": "72-74",
-    "condition": "Light rain shower",
+    "temp_range": "63-72",
+    "condition": "Cloudy ",
     "wind": "13 mph",
-    "humidity": "86%",
-    "chance_rain": "33%"
+    "humidity": "88%",
+    "chance_rain": "47%"
   },
   "celebration": null,
   "upcoming": [
     {
       "date": "2026-12-25",
       "event": "Christmas",
-      "daysUntil": 7
+      "daysUntil": 6
     }
   ],
-  "generatedAt": "2026-12-18T16:50:45.744Z"
+  "generatedAt": "2026-12-19T15:57:30.035Z"
 }
