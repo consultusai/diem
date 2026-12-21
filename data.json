@@ -1,23 +1,28 @@
 {
-  "date": "December 20, 2026",
-  "dayOfWeek": "Sunday",
+  "date": "December 21, 2026",
+  "dayOfWeek": "Monday",
   "usNews": [
     {
-      "title": "Friday Links #49: The Latest in JavaScript, Web and AI",
-      "description": "TypeScript 7.1 RC, State of JavaScript 2026, modern CSS, framework updates, and fresh developer tools.",
-      "url": "https://jsdevspace.substack.com/p/friday-links-49-the-latest-in-javascript"
+      "title": "A 3000-year-old poem meets AI: How researchers used artificial intelligence to recover ancient hymn written in Babylonian era",
+      "description": "Researchers Enrique Jiménez and Anmar Abdulillah Fadhil used AI to recover 120 lines of Babylon’s Erra Epic, bringing the known poem to roughly 90%. The passage portrays Marduk ordering Babylon’s destruction, not being tricked, prompting scholars to reconside…",
+      "url": "https://timesofindia.indiatimes.com/technology/tech-news/a-3000-year-old-poem-meets-ai-how-researchers-used-artificial-intelligence-to-recover-ancient-hymn-written-in-babylonian-era/articleshow/136892357.cms"
+    },
+    {
+      "title": "Week in review: Deloitte breach exposes staff data, NemesIIS attacks escalate to ransomware",
+      "description": "Here’s an overview of some of last week’s most interesting news, articles, interviews and videos: Digital identity bribery is possible with EU wallet credentials, researchers show Signed credentials from digital identity systems like the EU Digital Identity W…",
+      "url": "https://www.helpnetsecurity.com/2026/12/20/week-in-review-deloitte-breach-exposes-staff-data-nemesiis-attacks-escalate-to-ransomware/"
     }
   ],
   "miamiNews": [
     {
-      "title": "Miami & South Florida Business News",
-      "description": "Stay connected with the latest business, technology, and lifestyle news from Miami.",
-      "url": "https://www.miamigov.com"
+      "title": "Women Driving Grit, Resiliance, and Innovation: Three Solid Listens For Your Holiday Travel…",
+      "description": "This past week we had a great conversation with Maury Povich on reinventing, staying young in mind and his love of sports that started with his dad, the legendary Washington Post columnist Shirley Povich. However one of the things that was most fun about the …",
+      "url": "https://joefavorito.com/2026/12/20/women-driving-grit-resiliance-and-innovation-three-solid-listens-for-your-holiday-travel/"
     }
   ],
   "tip": {
-    "title": "The 80/20 Rule for Relationships",
-    "content": "80% of your relationship happiness comes from 20% of your time together. Focus that 20% on quality moments without distractions."
+    "title": "Date Night Idea: Swap Bucket Lists",
+    "content": "Ask your girlfriend to share 3 things on her bucket list you didn't know about. Listen without planning. Then share yours. This creates deeper connection in 15 minutes."
   },
   "actions": [
     {
@@ -37,25 +42,25 @@
     }
   ],
   "article": {
-    "title": "Why Relationships Need Boundaries",
-    "source": "The Atlantic",
-    "reason": "With friends visiting for 2 weeks, good reminder to set expectations early.",
-    "url": "https://www.theatlantic.com"
+    "title": "The Cold Email Playbook That Actually Works",
+    "source": "Substack",
+    "reason": "Direct parallel to your PMC outreach. Shows how top SaaS founders personalize at scale.",
+    "url": "https://substack.com"
   },
   "weather": {
-    "temp_range": "57-72",
-    "condition": "Cloudy ",
-    "wind": "6 mph",
-    "humidity": "71%",
-    "chance_rain": "11%"
+    "temp_range": "71-75",
+    "condition": "Patchy rain nearby",
+    "wind": "7 mph",
+    "humidity": "57%",
+    "chance_rain": "16%"
   },
   "celebration": null,
   "upcoming": [
     {
       "date": "2026-12-25",
       "event": "Christmas",
-      "daysUntil": 5
+      "daysUntil": 4
     }
   ],
-  "generatedAt": "2026-12-20T16:14:43.505Z"
+  "generatedAt": "2026-12-21T20:20:26.661Z"
 }
