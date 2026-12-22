@@ -1,28 +1,33 @@
 {
-  "date": "December 21, 2026",
-  "dayOfWeek": "Monday",
+  "date": "December 22, 2026",
+  "dayOfWeek": "Tuesday",
   "usNews": [
     {
-      "title": "A 3000-year-old poem meets AI: How researchers used artificial intelligence to recover ancient hymn written in Babylonian era",
-      "description": "Researchers Enrique Jiménez and Anmar Abdulillah Fadhil used AI to recover 120 lines of Babylon’s Erra Epic, bringing the known poem to roughly 90%. The passage portrays Marduk ordering Babylon’s destruction, not being tricked, prompting scholars to reconside…",
-      "url": "https://timesofindia.indiatimes.com/technology/tech-news/a-3000-year-old-poem-meets-ai-how-researchers-used-artificial-intelligence-to-recover-ancient-hymn-written-in-babylonian-era/articleshow/136892357.cms"
+      "title": "The week in AI-native telco (12-18 Dec 2026)",
+      "description": "Global business opportunities for an ‘AI platformer’ and significant AI voice developments dominated this week’s headlinesTelco AI models, agentic automation, …",
+      "url": "https://www.telecomtv.com/content/ai/the-week-in-ai-native-telco-12-18-dec-2026-56911/"
     },
     {
-      "title": "Week in review: Deloitte breach exposes staff data, NemesIIS attacks escalate to ransomware",
-      "description": "Here’s an overview of some of last week’s most interesting news, articles, interviews and videos: Digital identity bribery is possible with EU wallet credentials, researchers show Signed credentials from digital identity systems like the EU Digital Identity W…",
-      "url": "https://www.helpnetsecurity.com/2026/12/20/week-in-review-deloitte-breach-exposes-staff-data-nemesiis-attacks-escalate-to-ransomware/"
+      "title": "The State of Agentic AI in 2027: Where We’re Headed and What’s Overhyped",
+      "description": "Gartner predicts 40% of agentic AI projects will be canceled by 2027. Here's what's working, what isn't, and what data scientists need to know.",
+      "url": "https://www.kdnuggets.com/the-state-of-agentic-ai-in-2027-where-were-headed-and-whats-overhyped"
+    },
+    {
+      "title": "AI Displacement of Entry-Level IT Workers Reshapes India’s Tech Employment Landscape",
+      "description": "Artificial intelligence (AI) is replacing junior IT positions in India that once served as a path to the middle class for millions of graduates. According to a Reuters dispatch filed from Bengaluru, London and Paris and carried by the Japan Times on Dec. 20, …",
+      "url": "https://www.naturalnews.com/2026-12-21-ai-displacement-entry-level-workers-reshapes-india.html"
     }
   ],
   "miamiNews": [
     {
-      "title": "Women Driving Grit, Resiliance, and Innovation: Three Solid Listens For Your Holiday Travel…",
-      "description": "This past week we had a great conversation with Maury Povich on reinventing, staying young in mind and his love of sports that started with his dad, the legendary Washington Post columnist Shirley Povich. However one of the things that was most fun about the …",
-      "url": "https://joefavorito.com/2026/12/20/women-driving-grit-resiliance-and-innovation-three-solid-listens-for-your-holiday-travel/"
+      "title": "West Palm Beach drone maker loses sponsorship deal with F1 team",
+      "description": "Aston Martin's F1 team ended its sponsorship deal with a West Palm Beach drone maker.",
+      "url": "https://www.palmbeachpost.com/story/business/manufacturing/2026/12/21/ondas-loses-aston-martin-f1-deal-over-israel-drone-work/93295095007/"
     }
   ],
   "tip": {
-    "title": "Date Night Idea: Swap Bucket Lists",
-    "content": "Ask your girlfriend to share 3 things on her bucket list you didn't know about. Listen without planning. Then share yours. This creates deeper connection in 15 minutes."
+    "title": "One Thing Rule for Productivity",
+    "content": "Pick ONE main goal per day. Everything else is bonus. This week: Guest bedroom revamp. This month: Scale PMC outreach."
   },
   "actions": [
     {
@@ -42,25 +47,25 @@
     }
   ],
   "article": {
-    "title": "The Cold Email Playbook That Actually Works",
-    "source": "Substack",
-    "reason": "Direct parallel to your PMC outreach. Shows how top SaaS founders personalize at scale.",
-    "url": "https://substack.com"
+    "title": "The Founder's Guide to Hiring Your First Team",
+    "source": "Paul Graham Essays",
+    "reason": "As you scale PMC outreach, you'll need help. Start thinking about hiring early.",
+    "url": "http://paulgraham.com"
   },
   "weather": {
-    "temp_range": "71-75",
-    "condition": "Patchy rain nearby",
-    "wind": "7 mph",
-    "humidity": "57%",
-    "chance_rain": "16%"
+    "temp_range": "73-78",
+    "condition": "Patchy light drizzle",
+    "wind": "12 mph",
+    "humidity": "67%",
+    "chance_rain": "15%"
   },
   "celebration": null,
   "upcoming": [
     {
       "date": "2026-12-25",
       "event": "Christmas",
-      "daysUntil": 4
+      "daysUntil": 3
     }
   ],
-  "generatedAt": "2026-12-21T20:20:26.661Z"
+  "generatedAt": "2026-12-22T18:03:17.533Z"
 }
