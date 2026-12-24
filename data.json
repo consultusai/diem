@@ -1,33 +1,33 @@
 {
-  "date": "December 23, 2026",
-  "dayOfWeek": "Wednesday",
+  "date": "December 24, 2026",
+  "dayOfWeek": "Thursday",
   "usNews": [
     {
-      "title": "Evolving the IT Operating Model: 2027 Predictions CIOs and CTOs Can’t Ignore",
-      "description": "By 2027, IT must move beyond transformation toward AI reinvention. Success will depend on trusted, model-agnostic context layers, accountable knowledge governance, data literacy, rigorous agent testing, and risk-based software oversight. CIOs must also manage…",
-      "url": "https://drive.starcio.com/2026/12/evolving-the-it-operating-model-2027-predictions-cios-and-ctos-cant-ignore/"
+      "title": "Fortytwo launches Laser Blue, says it beats frontier models at machine learning research",
+      "description": "Swarm inference startup Fortytwo MENA Ltd. today launched Laser Blue, a general-purpose artificial intelligence model it claims can beat frontier models at machine learning research. Underpinning Laser Blue is a new approach to test-time scaling, the practice…",
+      "url": "https://siliconangle.com/2026/12/23/fortytwo-launches-laser-blue-says-it-beats-frontier-models-at-machine-learning-research/"
     },
     {
-      "title": "Mistral Discovery: Frontier AI in the hands of scientists",
-      "description": "Mistral Discovery is our new research team for science. Open models, datasets and tools built with scientists in physics, chemistry and mathematics.",
-      "url": "https://mistral.ai/news/mistral-discovery/"
+      "title": "AI for the real world: Industrial AI, digital twins and the Eigen Engineering Agent at Siemens’ Transform Innovation Day 2026",
+      "description": "<i>At the seventh edition of </i><b><i>Siemens India’s Transform Innovation Day 2026</i></b><i> in India, leaders and technologists explored how merging physical and digital worlds through Industrial AI builds supply-chain resilience and boosts productivity a…",
+      "url": "https://m.economictimes.com/tech/technology/ai-for-the-real-world-industrial-ai-digital-twins-and-the-eigen-engineering-agent-at-siemens-transform-innovation-day-2026/articleshow/136973337.cms"
     },
     {
-      "title": "I’ve built 2 enterprise tech companies and many AI tools investors are funding wouldn’t have survived my sales meetings",
-      "description": "The AI funding boom is rewarding demos over proof.",
-      "url": "https://fortune.com/2026/12/22/ai-funding-demos-enterprise-sales-meetings-mohit-aron/"
+      "title": "Show HN: Cold-start anti-self-approval and 0-token guardrails for coding agents",
+      "description": "Local-first multi-model orchestration, cold-start anti-self-approval, and 0-token Git guardrails for coding agents. - Wilson1030/RigLock",
+      "url": "https://github.com/Wilson1030/RigLock"
     }
   ],
   "miamiNews": [
     {
-      "title": "A new group wants to take MAHA global — the pitch is big, the plan is fuzzy",
-      "description": "“We are not only about making America healthy — but everybody,\" Daphne Barak told The Post.",
-      "url": "https://nypost.com/2026/12/22/health/inside-the-new-push-to-take-maha-global/"
+      "title": "Miami & South Florida Business News",
+      "description": "Stay connected with the latest business, technology, and lifestyle news from Miami.",
+      "url": "https://www.miamigov.com"
     }
   ],
   "tip": {
-    "title": "Batch Your Email Reviews",
-    "content": "Check emails at 9 AM, 12 PM, 3 PM instead of constantly. Reduces context-switching and lets you focus on deep work."
+    "title": "One Thing Rule for Productivity",
+    "content": "Pick ONE main goal per day. Everything else is bonus. This week: Guest bedroom revamp. This month: Scale PMC outreach."
   },
   "actions": [
     {
@@ -47,25 +47,25 @@
     }
   ],
   "article": {
-    "title": "How to Build a $1M Consulting Business",
-    "source": "First Round Review",
-    "reason": "Directly relevant to scaling your consulting practice. Real numbers on positioning and pricing.",
-    "url": "https://firstround.com"
+    "title": "The Cold Email Playbook That Actually Works",
+    "source": "Substack",
+    "reason": "Direct parallel to your PMC outreach. Shows how top SaaS founders personalize at scale.",
+    "url": "https://substack.com"
   },
   "weather": {
-    "temp_range": "76-79",
-    "condition": "Light rain shower",
+    "temp_range": "77-82",
+    "condition": "Patchy rain nearby",
     "wind": "13 mph",
-    "humidity": "78%",
-    "chance_rain": "24%"
+    "humidity": "75%",
+    "chance_rain": "30%"
   },
   "celebration": null,
   "upcoming": [
     {
       "date": "2026-12-25",
       "event": "Christmas",
-      "daysUntil": 2
+      "daysUntil": 1
     }
   ],
-  "generatedAt": "2026-12-23T17:59:46.143Z"
+  "generatedAt": "2026-12-24T17:50:17.893Z"
 }
