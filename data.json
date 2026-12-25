@@ -1,33 +1,28 @@
 {
-  "date": "December 24, 2026",
-  "dayOfWeek": "Thursday",
+  "date": "December 25, 2026",
+  "dayOfWeek": "Friday",
   "usNews": [
     {
-      "title": "Fortytwo launches Laser Blue, says it beats frontier models at machine learning research",
-      "description": "Swarm inference startup Fortytwo MENA Ltd. today launched Laser Blue, a general-purpose artificial intelligence model it claims can beat frontier models at machine learning research. Underpinning Laser Blue is a new approach to test-time scaling, the practice…",
-      "url": "https://siliconangle.com/2026/12/23/fortytwo-launches-laser-blue-says-it-beats-frontier-models-at-machine-learning-research/"
+      "title": "6 Best Shadow AI Detection Tools to Find Unapproved AI Agents and Tools",
+      "description": "Compare 6 Shadow AI detection tools to identify unauthorized AI agents, personal accounts, MCP servers and plugins running on employee devices.",
+      "url": "https://hackread.com/best-shadow-ai-detection-tools/"
     },
     {
-      "title": "AI for the real world: Industrial AI, digital twins and the Eigen Engineering Agent at Siemens’ Transform Innovation Day 2026",
-      "description": "<i>At the seventh edition of </i><b><i>Siemens India’s Transform Innovation Day 2026</i></b><i> in India, leaders and technologists explored how merging physical and digital worlds through Industrial AI builds supply-chain resilience and boosts productivity a…",
-      "url": "https://m.economictimes.com/tech/technology/ai-for-the-real-world-industrial-ai-digital-twins-and-the-eigen-engineering-agent-at-siemens-transform-innovation-day-2026/articleshow/136973337.cms"
-    },
-    {
-      "title": "Show HN: Cold-start anti-self-approval and 0-token guardrails for coding agents",
-      "description": "Local-first multi-model orchestration, cold-start anti-self-approval, and 0-token Git guardrails for coding agents. - Wilson1030/RigLock",
-      "url": "https://github.com/Wilson1030/RigLock"
+      "title": "AI is accelerating cyberattacks — experts warn of even more damage in 2027",
+      "description": "AI helped attackers move faster in 2026. Cybersecurity experts warn of a tougher test in 2027.",
+      "url": "https://www.cnbc.com/2026/12/24/ai-cyberattacks-hackers-defense-2027-outlook.html"
     }
   ],
   "miamiNews": [
     {
-      "title": "Miami & South Florida Business News",
-      "description": "Stay connected with the latest business, technology, and lifestyle news from Miami.",
-      "url": "https://www.miamigov.com"
+      "title": "US, China have agreed to extend their trade truce for 6 months: Trump admin",
+      "description": "The US and China will extend their trade truce by six months until July 10, 2027, the Trump administration announced Wednesday, about a week after President Donald Trump met with Chinese leader Xi Jinping on the sidelines of the Group of 20 summit meeting in …",
+      "url": "https://www.business-standard.com/world-news/us-china-have-agreed-to-extend-their-trade-truce-for-6-months-trump-admin-126122400056_1.html"
     }
   ],
   "tip": {
-    "title": "One Thing Rule for Productivity",
-    "content": "Pick ONE main goal per day. Everything else is bonus. This week: Guest bedroom revamp. This month: Scale PMC outreach."
+    "title": "Date Night Idea: Swap Bucket Lists",
+    "content": "Ask your girlfriend to share 3 things on her bucket list you didn't know about. Listen without planning. Then share yours. This creates deeper connection in 15 minutes."
   },
   "actions": [
     {
@@ -47,25 +42,28 @@
     }
   ],
   "article": {
-    "title": "The Cold Email Playbook That Actually Works",
-    "source": "Substack",
-    "reason": "Direct parallel to your PMC outreach. Shows how top SaaS founders personalize at scale.",
-    "url": "https://substack.com"
+    "title": "The Founder's Guide to Hiring Your First Team",
+    "source": "Paul Graham Essays",
+    "reason": "As you scale PMC outreach, you'll need help. Start thinking about hiring early.",
+    "url": "http://paulgraham.com"
   },
   "weather": {
-    "temp_range": "77-82",
-    "condition": "Patchy rain nearby",
-    "wind": "13 mph",
-    "humidity": "75%",
-    "chance_rain": "30%"
+    "temp_range": "58-68",
+    "condition": "Overcast ",
+    "wind": "16 mph",
+    "humidity": "40%",
+    "chance_rain": "23%"
   },
-  "celebration": null,
+  "celebration": {
+    "holiday": "Christmas",
+    "event": "In 1 AD (traditional date), Jesus Christ was born."
+  },
   "upcoming": [
     {
       "date": "2026-12-25",
       "event": "Christmas",
-      "daysUntil": 1
+      "daysUntil": 0
     }
   ],
-  "generatedAt": "2026-12-24T17:50:17.893Z"
+  "generatedAt": "2026-12-25T17:51:37.934Z"
 }
