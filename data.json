@@ -1,23 +1,18 @@
 {
-  "date": "December 25, 2026",
-  "dayOfWeek": "Friday",
+  "date": "December 26, 2026",
+  "dayOfWeek": "Saturday",
   "usNews": [
     {
-      "title": "6 Best Shadow AI Detection Tools to Find Unapproved AI Agents and Tools",
-      "description": "Compare 6 Shadow AI detection tools to identify unauthorized AI agents, personal accounts, MCP servers and plugins running on employee devices.",
-      "url": "https://hackread.com/best-shadow-ai-detection-tools/"
-    },
-    {
-      "title": "AI is accelerating cyberattacks — experts warn of even more damage in 2027",
-      "description": "AI helped attackers move faster in 2026. Cybersecurity experts warn of a tougher test in 2027.",
-      "url": "https://www.cnbc.com/2026/12/24/ai-cyberattacks-hackers-defense-2027-outlook.html"
+      "title": "A Markdown file isn’t a guardrail",
+      "description": "Ryan chats with DV Lamba, Chief Product and Technology Officer at OneTrust, about moving agentic governance from static policy documents into runtime execution.",
+      "url": "https://stackoverflow.blog/2026/12/25/a-markdown-file-isn-t-a-guardrail/"
     }
   ],
   "miamiNews": [
     {
-      "title": "US, China have agreed to extend their trade truce for 6 months: Trump admin",
-      "description": "The US and China will extend their trade truce by six months until July 10, 2027, the Trump administration announced Wednesday, about a week after President Donald Trump met with Chinese leader Xi Jinping on the sidelines of the Group of 20 summit meeting in …",
-      "url": "https://www.business-standard.com/world-news/us-china-have-agreed-to-extend-their-trade-truce-for-6-months-trump-admin-126122400056_1.html"
+      "title": "Trump says he'll sign Bill tightening China's access to advanced AI chips",
+      "description": "President Donald Trump on Thursday said he will sign sweeping legislation that would further restrict China's access to powerful computing chips but will also use presidential discretion as allowed by the bill to decide which chips to sell.\n\"I'll sign it,\" Tr…",
+      "url": "https://www.business-standard.com/world-news/trump-says-he-ll-sign-bill-tightening-china-s-access-to-advanced-ai-chips-126122500053_1.html"
     }
   ],
   "tip": {
@@ -42,28 +37,19 @@
     }
   ],
   "article": {
-    "title": "The Founder's Guide to Hiring Your First Team",
-    "source": "Paul Graham Essays",
-    "reason": "As you scale PMC outreach, you'll need help. Start thinking about hiring early.",
-    "url": "http://paulgraham.com"
+    "title": "Data-Driven Decision Making for Startups",
+    "source": "Andreessen Horowitz",
+    "reason": "Using BigQuery and Dataform for PMC metrics. How to turn data into strategy.",
+    "url": "https://a16z.com"
   },
   "weather": {
-    "temp_range": "58-68",
+    "temp_range": "57-73",
     "condition": "Overcast ",
-    "wind": "16 mph",
-    "humidity": "40%",
-    "chance_rain": "23%"
+    "wind": "15 mph",
+    "humidity": "64%",
+    "chance_rain": "19%"
   },
-  "celebration": {
-    "holiday": "Christmas",
-    "event": "In 1 AD (traditional date), Jesus Christ was born."
-  },
-  "upcoming": [
-    {
-      "date": "2026-12-25",
-      "event": "Christmas",
-      "daysUntil": 0
-    }
-  ],
-  "generatedAt": "2026-12-25T17:51:37.934Z"
+  "celebration": null,
+  "upcoming": [],
+  "generatedAt": "2026-12-26T16:54:22.149Z"
 }
