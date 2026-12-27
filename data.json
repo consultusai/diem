@@ -1,23 +1,23 @@
 {
-  "date": "December 26, 2026",
-  "dayOfWeek": "Saturday",
+  "date": "December 27, 2026",
+  "dayOfWeek": "Sunday",
   "usNews": [
     {
-      "title": "A Markdown file isn’t a guardrail",
-      "description": "Ryan chats with DV Lamba, Chief Product and Technology Officer at OneTrust, about moving agentic governance from static policy documents into runtime execution.",
-      "url": "https://stackoverflow.blog/2026/12/25/a-markdown-file-isn-t-a-guardrail/"
+      "title": "Meet the coders searching for AI-proof careers in unexpected places",
+      "description": "AI coding sped up the job, but some engineers say it removed the problem-solving they loved — pushing them toward art, trading, and other careers.",
+      "url": "https://www.businessinsider.com/software-engineer-career-pivot-ai-upends-roles-2026-12"
     }
   ],
   "miamiNews": [
     {
-      "title": "Trump says he'll sign Bill tightening China's access to advanced AI chips",
-      "description": "President Donald Trump on Thursday said he will sign sweeping legislation that would further restrict China's access to powerful computing chips but will also use presidential discretion as allowed by the bill to decide which chips to sell.\n\"I'll sign it,\" Tr…",
-      "url": "https://www.business-standard.com/world-news/trump-says-he-ll-sign-bill-tightening-china-s-access-to-advanced-ai-chips-126122500053_1.html"
+      "title": "An AI attack on a central bank and UBS in Miami? One bank’s 10 wild predictions for 2027",
+      "description": "Syz Group’s 10 market scenarios for 2027 include a central bank cyberattack, a UBS move to Miami and weight-loss pills cutting packaged-food demand",
+      "url": "https://www.cnbc.com/2026/12/26/syz-group-2027-market-surprises.html"
     }
   ],
   "tip": {
-    "title": "Date Night Idea: Swap Bucket Lists",
-    "content": "Ask your girlfriend to share 3 things on her bucket list you didn't know about. Listen without planning. Then share yours. This creates deeper connection in 15 minutes."
+    "title": "The 80/20 Rule for Relationships",
+    "content": "80% of your relationship happiness comes from 20% of your time together. Focus that 20% on quality moments without distractions."
   },
   "actions": [
     {
@@ -43,13 +43,13 @@
     "url": "https://a16z.com"
   },
   "weather": {
-    "temp_range": "57-73",
-    "condition": "Overcast ",
-    "wind": "15 mph",
-    "humidity": "64%",
-    "chance_rain": "19%"
+    "temp_range": "70-74",
+    "condition": "Patchy rain nearby",
+    "wind": "7 mph",
+    "humidity": "72%",
+    "chance_rain": "14%"
   },
   "celebration": null,
   "upcoming": [],
-  "generatedAt": "2026-12-26T16:54:22.149Z"
+  "generatedAt": "2026-12-27T17:26:56.009Z"
 }
