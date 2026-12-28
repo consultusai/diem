@@ -1,23 +1,33 @@
 {
-  "date": "December 27, 2026",
-  "dayOfWeek": "Sunday",
+  "date": "December 28, 2026",
+  "dayOfWeek": "Monday",
   "usNews": [
     {
-      "title": "Meet the coders searching for AI-proof careers in unexpected places",
-      "description": "AI coding sped up the job, but some engineers say it removed the problem-solving they loved — pushing them toward art, trading, and other careers.",
-      "url": "https://www.businessinsider.com/software-engineer-career-pivot-ai-upends-roles-2026-12"
+      "title": "20 best data-driven marketing agencies in 2027 | Fintech24h",
+      "description": "Explore the 20 best data-driven marketing agencies in 2027. Compare top partners specializing in AI analytics, fintech growth, and performance marketing.",
+      "url": "https://fintech24h.com/blog/20-best-data-driven-marketing-agencies-in-2027"
+    },
+    {
+      "title": "IT sector faces AI-led disruption as growth slows, visa curbs raise costs",
+      "description": "India's USD 315-billion technology industry is heading into 2027 at a critical inflection point, as artificial intelligence (AI) disrupts its traditional headcount-driven business model, restrictive US immigration policies threaten to raise delivery costs, an…",
+      "url": "https://www.business-standard.com/industry/news/it-sector-faces-ai-led-disruption-as-growth-slows-visa-curbs-raise-costs-126122700152_1.html"
+    },
+    {
+      "title": "Show HN: Coevon – Zero-LLM repo map and scope guard for AI coding agents",
+      "description": "Understand, change and check large software projects with AI, even if you don&#39;t code. See what the code does, limit what AI may change, and get a plain-language report of every change. Static a...",
+      "url": "https://github.com/rockpunkgod/coevon"
     }
   ],
   "miamiNews": [
     {
-      "title": "An AI attack on a central bank and UBS in Miami? One bank’s 10 wild predictions for 2027",
-      "description": "Syz Group’s 10 market scenarios for 2027 include a central bank cyberattack, a UBS move to Miami and weight-loss pills cutting packaged-food demand",
-      "url": "https://www.cnbc.com/2026/12/26/syz-group-2027-market-surprises.html"
+      "title": "Sunday Summary: Go Ahead, Make Our Day.",
+      "description": "The now late and already very great Clint Eastwood once said, “I don’t believe in pessimism. If something doesn’t come up the way you want, forge ahead.”  That’s quite applicable to the commercial real estate industry in this fast-fading year. It was an annus…",
+      "url": "https://commercialobserver.com/2026/12/sunday-summary-last-week-december/"
     }
   ],
   "tip": {
-    "title": "The 80/20 Rule for Relationships",
-    "content": "80% of your relationship happiness comes from 20% of your time together. Focus that 20% on quality moments without distractions."
+    "title": "Team Connection Hack",
+    "content": "Start your next meeting by asking your team one non-work question: 'What's something you learned this week?' Builds psychological safety and shows you care beyond metrics."
   },
   "actions": [
     {
@@ -43,13 +53,13 @@
     "url": "https://a16z.com"
   },
   "weather": {
-    "temp_range": "70-74",
-    "condition": "Patchy rain nearby",
-    "wind": "7 mph",
-    "humidity": "72%",
-    "chance_rain": "14%"
+    "temp_range": "61-68",
+    "condition": "Sunny",
+    "wind": "6 mph",
+    "humidity": "52%",
+    "chance_rain": "16%"
   },
   "celebration": null,
   "upcoming": [],
-  "generatedAt": "2026-12-27T17:26:56.009Z"
+  "generatedAt": "2026-12-28T21:35:50.944Z"
 }
