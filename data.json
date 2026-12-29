@@ -1,33 +1,33 @@
 {
-  "date": "December 28, 2026",
-  "dayOfWeek": "Monday",
+  "date": "December 29, 2026",
+  "dayOfWeek": "Tuesday",
   "usNews": [
     {
-      "title": "20 best data-driven marketing agencies in 2027 | Fintech24h",
-      "description": "Explore the 20 best data-driven marketing agencies in 2027. Compare top partners specializing in AI analytics, fintech growth, and performance marketing.",
-      "url": "https://fintech24h.com/blog/20-best-data-driven-marketing-agencies-in-2027"
+      "title": "Computer Use Agent: Build a Docker Sandbox for Desktop Automation",
+      "description": "Table of Contents Computer Use Agent: Build a Docker Sandbox for Desktop Automation What Is Computer Use? How a Computer Use Agent Works: The Observe, Decide, Act, Verify Loop Computer Use vs. RPA, API Integrations, and Browser Agents Model Responsibilities…\n…",
+      "url": "https://pyimagesearch.com/2026/12/28/computer-use-agent-build-a-docker-sandbox-for-desktop-automation/"
     },
     {
-      "title": "IT sector faces AI-led disruption as growth slows, visa curbs raise costs",
-      "description": "India's USD 315-billion technology industry is heading into 2027 at a critical inflection point, as artificial intelligence (AI) disrupts its traditional headcount-driven business model, restrictive US immigration policies threaten to raise delivery costs, an…",
-      "url": "https://www.business-standard.com/industry/news/it-sector-faces-ai-led-disruption-as-growth-slows-visa-curbs-raise-costs-126122700152_1.html"
+      "title": "Monitor Amazon MWAA database health using Amazon CloudWatch",
+      "description": "Learn how to deploy an Amazon CloudWatch dashboard and alarms that give you early visibility into the health of your Amazon MWAA metadata database, so you can catch connection spikes and memory pressure before they cascade into environment outages.",
+      "url": "https://aws.amazon.com/blogs/big-data/monitor-amazon-mwaa-database-health-using-amazon-cloudwatch/"
     },
     {
-      "title": "Show HN: Coevon – Zero-LLM repo map and scope guard for AI coding agents",
-      "description": "Understand, change and check large software projects with AI, even if you don&#39;t code. See what the code does, limit what AI may change, and get a plain-language report of every change. Static a...",
-      "url": "https://github.com/rockpunkgod/coevon"
+      "title": "How to build AI agents without coding",
+      "description": "Build AI agents without coding using no-code platforms and visual workflows. Follow this five-step guide to launch your first agent, with testing and human oversight built in.",
+      "url": "https://blog.hubspot.com/marketing/build-ai-agents-without-coding"
     }
   ],
   "miamiNews": [
     {
-      "title": "Sunday Summary: Go Ahead, Make Our Day.",
-      "description": "The now late and already very great Clint Eastwood once said, “I don’t believe in pessimism. If something doesn’t come up the way you want, forge ahead.”  That’s quite applicable to the commercial real estate industry in this fast-fading year. It was an annus…",
-      "url": "https://commercialobserver.com/2026/12/sunday-summary-last-week-december/"
+      "title": "Call Him PrEP Daddy",
+      "description": "Tristan Schukraft is vertically integrating gay life — one Descovy prescription at a time. PrEP, and a federal loophole called 340b, has transformed his company MISTR into the funder of last resort for the entire gay pop-culture–industrial complex.",
+      "url": "https://nymag.com/intelligencer/article/tristan-schukraft-mistr-prep.html"
     }
   ],
   "tip": {
-    "title": "Team Connection Hack",
-    "content": "Start your next meeting by asking your team one non-work question: 'What's something you learned this week?' Builds psychological safety and shows you care beyond metrics."
+    "title": "The 10-Minute Audit Rule",
+    "content": "Before starting your day, spend 10 minutes reviewing your highest-value tasks. Check how many PMC emails were opened/replied to overnight. This 10 minutes saves 2 hours of scattered work."
   },
   "actions": [
     {
@@ -47,19 +47,19 @@
     }
   ],
   "article": {
-    "title": "Data-Driven Decision Making for Startups",
-    "source": "Andreessen Horowitz",
-    "reason": "Using BigQuery and Dataform for PMC metrics. How to turn data into strategy.",
-    "url": "https://a16z.com"
+    "title": "How to Build a $1M Consulting Business",
+    "source": "First Round Review",
+    "reason": "Directly relevant to scaling your consulting practice. Real numbers on positioning and pricing.",
+    "url": "https://firstround.com"
   },
   "weather": {
-    "temp_range": "61-68",
-    "condition": "Sunny",
-    "wind": "6 mph",
-    "humidity": "52%",
-    "chance_rain": "16%"
+    "temp_range": "55-64",
+    "condition": "Overcast ",
+    "wind": "7 mph",
+    "humidity": "73%",
+    "chance_rain": "7%"
   },
   "celebration": null,
   "upcoming": [],
-  "generatedAt": "2026-12-28T21:35:50.944Z"
+  "generatedAt": "2026-12-29T18:57:31.248Z"
 }
