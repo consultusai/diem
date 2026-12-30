@@ -1,33 +1,33 @@
 {
-  "date": "December 29, 2026",
-  "dayOfWeek": "Tuesday",
+  "date": "December 30, 2026",
+  "dayOfWeek": "Wednesday",
   "usNews": [
     {
-      "title": "Computer Use Agent: Build a Docker Sandbox for Desktop Automation",
-      "description": "Table of Contents Computer Use Agent: Build a Docker Sandbox for Desktop Automation What Is Computer Use? How a Computer Use Agent Works: The Observe, Decide, Act, Verify Loop Computer Use vs. RPA, API Integrations, and Browser Agents Model Responsibilities…\n…",
-      "url": "https://pyimagesearch.com/2026/12/28/computer-use-agent-build-a-docker-sandbox-for-desktop-automation/"
+      "title": "Selecting the Best AI Blog Writer for B2B Product and Service Marketing",
+      "description": "B2B teams choose the best AI blog writer by evaluating technical document ingestion, contextual internal linking, and direct CMS publishing automation.",
+      "url": "https://www.trendhopper.ai/blog/selecting-the-best-ai-blog-writer-for-b2b-product-and-service-marketing"
     },
     {
-      "title": "Monitor Amazon MWAA database health using Amazon CloudWatch",
-      "description": "Learn how to deploy an Amazon CloudWatch dashboard and alarms that give you early visibility into the health of your Amazon MWAA metadata database, so you can catch connection spikes and memory pressure before they cascade into environment outages.",
-      "url": "https://aws.amazon.com/blogs/big-data/monitor-amazon-mwaa-database-health-using-amazon-cloudwatch/"
+      "title": "How to Build a Growth Marketing Stack for Startups in 2027: A Complete Guide",
+      "description": "To build a growth marketing stack for a startup in 2027, start with clean event tracking, a lightweight CRM, automated lifecycle email, a low-maintenance ETL pipeline into a central warehouse, and selective AI workflows tied directly to pipeline and retention…",
+      "url": "https://the-digital-reader.com/how-to-build-a-growth-marketing-stack-for-startups-in-2027-a-complete-guide/"
     },
     {
-      "title": "How to build AI agents without coding",
-      "description": "Build AI agents without coding using no-code platforms and visual workflows. Follow this five-step guide to launch your first agent, with testing and human oversight built in.",
-      "url": "https://blog.hubspot.com/marketing/build-ai-agents-without-coding"
+      "title": "US government is probing 3.7 million Teslas over what has been one of its 'signature design' feature and now complaints term it as 'potential safety defect'",
+      "description": "NHTSA has expanded its investigation into Tesla’s electronic door handles to cover 3.7 million vehicles across several models nationwide. The agency is examining whether exterior handles can fail when electrical power is lost. It has received 34 complaints, i…",
+      "url": "https://timesofindia.indiatimes.com/technology/tech-news/us-government-is-probing-3-7-million-teslas-over-what-has-been-one-of-its-signature-design-feature-and-now-complaints-term-it-as-potential-safety-defect/articleshow/137151808.cms"
     }
   ],
   "miamiNews": [
     {
-      "title": "Call Him PrEP Daddy",
-      "description": "Tristan Schukraft is vertically integrating gay life — one Descovy prescription at a time. PrEP, and a federal loophole called 340b, has transformed his company MISTR into the funder of last resort for the entire gay pop-culture–industrial complex.",
-      "url": "https://nymag.com/intelligencer/article/tristan-schukraft-mistr-prep.html"
+      "title": "Robotaxis Are Here — But My Wheelchair and I Still Can’t Ride",
+      "description": "The AV revolution was supposed to be a boon to the disability community. So why is it so hard for a person in a wheelchair to get a ride?",
+      "url": "https://usa.streetsblog.org/2026/12/29/robotaxis-are-here-but-my-wheelchair-and-i-still-cant-ride"
     }
   ],
   "tip": {
-    "title": "The 10-Minute Audit Rule",
-    "content": "Before starting your day, spend 10 minutes reviewing your highest-value tasks. Check how many PMC emails were opened/replied to overnight. This 10 minutes saves 2 hours of scattered work."
+    "title": "Team Connection Hack",
+    "content": "Start your next meeting by asking your team one non-work question: 'What's something you learned this week?' Builds psychological safety and shows you care beyond metrics."
   },
   "actions": [
     {
@@ -47,19 +47,19 @@
     }
   ],
   "article": {
-    "title": "How to Build a $1M Consulting Business",
-    "source": "First Round Review",
-    "reason": "Directly relevant to scaling your consulting practice. Real numbers on positioning and pricing.",
-    "url": "https://firstround.com"
+    "title": "The Founder's Guide to Hiring Your First Team",
+    "source": "Paul Graham Essays",
+    "reason": "As you scale PMC outreach, you'll need help. Start thinking about hiring early.",
+    "url": "http://paulgraham.com"
   },
   "weather": {
-    "temp_range": "55-64",
-    "condition": "Overcast ",
-    "wind": "7 mph",
-    "humidity": "73%",
-    "chance_rain": "7%"
+    "temp_range": "58-66",
+    "condition": "Light rain shower",
+    "wind": "10 mph",
+    "humidity": "89%",
+    "chance_rain": "13%"
   },
   "celebration": null,
   "upcoming": [],
-  "generatedAt": "2026-12-29T18:57:31.248Z"
+  "generatedAt": "2026-12-30T23:11:47.706Z"
 }
