@@ -1,33 +1,33 @@
 {
-  "date": "December 30, 2026",
-  "dayOfWeek": "Wednesday",
+  "date": "December 31, 2026",
+  "dayOfWeek": "Thursday",
   "usNews": [
     {
-      "title": "Selecting the Best AI Blog Writer for B2B Product and Service Marketing",
-      "description": "B2B teams choose the best AI blog writer by evaluating technical document ingestion, contextual internal linking, and direct CMS publishing automation.",
-      "url": "https://www.trendhopper.ai/blog/selecting-the-best-ai-blog-writer-for-b2b-product-and-service-marketing"
+      "title": "New Ecommerce Tools: December 30, 2026",
+      "description": "New tools this week include product analytics, Meta ad tracking, global sourcing, agentic finance, AI sales agents, Amazon dropshipping, digital gift cards, and more.\nThe post New Ecommerce Tools: December 30, 2026 appeared first on Practical Ecommerce.",
+      "url": "https://www.practicalecommerce.com/new-ecommerce-tools-december-30-2026"
     },
     {
-      "title": "How to Build a Growth Marketing Stack for Startups in 2027: A Complete Guide",
-      "description": "To build a growth marketing stack for a startup in 2027, start with clean event tracking, a lightweight CRM, automated lifecycle email, a low-maintenance ETL pipeline into a central warehouse, and selective AI workflows tied directly to pipeline and retention…",
-      "url": "https://the-digital-reader.com/how-to-build-a-growth-marketing-stack-for-startups-in-2027-a-complete-guide/"
+      "title": "Dropbox transforms product launch process with AWS Quick",
+      "description": "Learn how Dropbox used AWS Quick to automate product launch readiness. The Launch Readiness Content Orchestration Platform (LRCOP) replaces a 40-hour manual process of compiling release notes, FAQs, and support guides from more than 20 systems with an AI pipe…",
+      "url": "https://aws.amazon.com/blogs/machine-learning/dropbox-transforms-product-launch-process-with-aws-quick/"
     },
     {
-      "title": "US government is probing 3.7 million Teslas over what has been one of its 'signature design' feature and now complaints term it as 'potential safety defect'",
-      "description": "NHTSA has expanded its investigation into Tesla’s electronic door handles to cover 3.7 million vehicles across several models nationwide. The agency is examining whether exterior handles can fail when electrical power is lost. It has received 34 complaints, i…",
-      "url": "https://timesofindia.indiatimes.com/technology/tech-news/us-government-is-probing-3-7-million-teslas-over-what-has-been-one-of-its-signature-design-feature-and-now-complaints-term-it-as-potential-safety-defect/articleshow/137151808.cms"
+      "title": "Top 10 Digital Marketing Trends For 2027: 8 Forecasts Tested Against The Evidence via @sejournal, @gregjarboe",
+      "description": "Eight major 2027 forecasts, tested against the evidence. Here are the 10 digital marketing trends worth funding, and how last year's predictions actually held up.\nThe post Top 10 Digital Marketing Trends For 2027: 8 Forecasts Tested Against The Evidence appea…",
+      "url": "https://www.searchenginejournal.com/the-top-10-digital-marketing-trends-for-2027/601647/"
     }
   ],
   "miamiNews": [
     {
-      "title": "Robotaxis Are Here — But My Wheelchair and I Still Can’t Ride",
-      "description": "The AV revolution was supposed to be a boon to the disability community. So why is it so hard for a person in a wheelchair to get a ride?",
-      "url": "https://usa.streetsblog.org/2026/12/29/robotaxis-are-here-but-my-wheelchair-and-i-still-cant-ride"
+      "title": "Trump claims US, Cuba hold ‘extremely good talks’ after airstrikes",
+      "description": "Trump says US and Cuba held ‘extremely good talks’ after airstrikes on a Havana shipyard, as world powers urged Washington to avoid further military action\n\nRead More: https://punchng.com/trump-claims-us-cuba-hold-extremely-good-talks-after-airstrikes/",
+      "url": "https://punchng.com/trump-claims-us-cuba-hold-extremely-good-talks-after-airstrikes/"
     }
   ],
   "tip": {
-    "title": "Team Connection Hack",
-    "content": "Start your next meeting by asking your team one non-work question: 'What's something you learned this week?' Builds psychological safety and shows you care beyond metrics."
+    "title": "Date Night Idea: Swap Bucket Lists",
+    "content": "Ask your girlfriend to share 3 things on her bucket list you didn't know about. Listen without planning. Then share yours. This creates deeper connection in 15 minutes."
   },
   "actions": [
     {
@@ -53,13 +53,13 @@
     "url": "http://paulgraham.com"
   },
   "weather": {
-    "temp_range": "58-66",
-    "condition": "Light rain shower",
-    "wind": "10 mph",
-    "humidity": "89%",
-    "chance_rain": "13%"
+    "temp_range": "61-71",
+    "condition": "Patchy rain nearby",
+    "wind": "12 mph",
+    "humidity": "72%",
+    "chance_rain": "33%"
   },
   "celebration": null,
   "upcoming": [],
-  "generatedAt": "2026-12-30T23:11:47.706Z"
+  "generatedAt": "2026-12-31T18:53:50.289Z"
 }
