@@ -1,33 +1,33 @@
 {
-  "date": "December 31, 2026",
-  "dayOfWeek": "Thursday",
+  "date": "January 1, 2027",
+  "dayOfWeek": "Friday",
   "usNews": [
     {
-      "title": "New Ecommerce Tools: December 30, 2026",
-      "description": "New tools this week include product analytics, Meta ad tracking, global sourcing, agentic finance, AI sales agents, Amazon dropshipping, digital gift cards, and more.\nThe post New Ecommerce Tools: December 30, 2026 appeared first on Practical Ecommerce.",
-      "url": "https://www.practicalecommerce.com/new-ecommerce-tools-december-30-2026"
+      "title": "The AI graveyard: a running list of projects and startups that didn't make it | TechCrunch",
+      "description": "From Apple's repeatedly delayed Siri AI to OpenAI's messy \"super app\" launch, here's a look at the AI projects that shut down or missed expectations.",
+      "url": "https://techcrunch.com/2026/12/31/the-ai-graveyard-a-running-list-of-projects-and-startups-that-didnt-make-it/"
     },
     {
-      "title": "Dropbox transforms product launch process with AWS Quick",
-      "description": "Learn how Dropbox used AWS Quick to automate product launch readiness. The Launch Readiness Content Orchestration Platform (LRCOP) replaces a 40-hour manual process of compiling release notes, FAQs, and support guides from more than 20 systems with an AI pipe…",
-      "url": "https://aws.amazon.com/blogs/machine-learning/dropbox-transforms-product-launch-process-with-aws-quick/"
+      "title": "Nearly 190 new unicorns were minted in 2026 — here they are | TechCrunch",
+      "description": "In 2026, AI ignited an investor frenzy, with more startups achieving unicorn status every month. Here's the full list of startups that were minted as unicorns this year.",
+      "url": "https://techcrunch.com/2026/12/31/nearly-190-new-unicorns-were-minted-in-2026-here-they-are/"
     },
     {
-      "title": "Top 10 Digital Marketing Trends For 2027: 8 Forecasts Tested Against The Evidence via @sejournal, @gregjarboe",
-      "description": "Eight major 2027 forecasts, tested against the evidence. Here are the 10 digital marketing trends worth funding, and how last year's predictions actually held up.\nThe post Top 10 Digital Marketing Trends For 2027: 8 Forecasts Tested Against The Evidence appea…",
-      "url": "https://www.searchenginejournal.com/the-top-10-digital-marketing-trends-for-2027/601647/"
+      "title": "Samsung Account AIOps: Multiagent operations automation journey with Amazon Bedrock AgentCore",
+      "description": "The Samsung Account SRE team built an agentic AIOps system on Amazon Bedrock AgentCore to operate a service used by 2.1 billion people. Part 1 covers the multiagent architecture and the foundations for dependable operations: managed runtime, observability, ev…",
+      "url": "https://aws.amazon.com/blogs/machine-learning/samsung-account-aiops-multiagent-operations-automation-journey-with-amazon-bedrock-agentcore/"
     }
   ],
   "miamiNews": [
     {
-      "title": "Trump claims US, Cuba hold ‘extremely good talks’ after airstrikes",
-      "description": "Trump says US and Cuba held ‘extremely good talks’ after airstrikes on a Havana shipyard, as world powers urged Washington to avoid further military action\n\nRead More: https://punchng.com/trump-claims-us-cuba-hold-extremely-good-talks-after-airstrikes/",
-      "url": "https://punchng.com/trump-claims-us-cuba-hold-extremely-good-talks-after-airstrikes/"
+      "title": "Miami & South Florida Business News",
+      "description": "Stay connected with the latest business, technology, and lifestyle news from Miami.",
+      "url": "https://www.miamigov.com"
     }
   ],
   "tip": {
-    "title": "Date Night Idea: Swap Bucket Lists",
-    "content": "Ask your girlfriend to share 3 things on her bucket list you didn't know about. Listen without planning. Then share yours. This creates deeper connection in 15 minutes."
+    "title": "Batch Your Email Reviews",
+    "content": "Check emails at 9 AM, 12 PM, 3 PM instead of constantly. Reduces context-switching and lets you focus on deep work."
   },
   "actions": [
     {
@@ -47,19 +47,22 @@
     }
   ],
   "article": {
-    "title": "The Founder's Guide to Hiring Your First Team",
-    "source": "Paul Graham Essays",
-    "reason": "As you scale PMC outreach, you'll need help. Start thinking about hiring early.",
-    "url": "http://paulgraham.com"
+    "title": "How to Build a $1M Consulting Business",
+    "source": "First Round Review",
+    "reason": "Directly relevant to scaling your consulting practice. Real numbers on positioning and pricing.",
+    "url": "https://firstround.com"
   },
   "weather": {
-    "temp_range": "61-71",
-    "condition": "Patchy rain nearby",
-    "wind": "12 mph",
-    "humidity": "72%",
-    "chance_rain": "33%"
+    "temp_range": "61-72",
+    "condition": "Sunny",
+    "wind": "9 mph",
+    "humidity": "56%",
+    "chance_rain": "20%"
   },
-  "celebration": null,
+  "celebration": {
+    "holiday": "New Years Day",
+    "event": null
+  },
   "upcoming": [],
-  "generatedAt": "2026-12-31T18:53:50.289Z"
+  "generatedAt": "2027-01-01T18:56:22.614Z"
 }
